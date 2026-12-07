@@ -1,0 +1,77 @@
+# 매일 아침 6시(한국 시간)에 행사를 모으고, 블로그 초안을 만들고, 사이트를 다시 배포한다.
+name: daily-update
+
+on:
+  schedule:
+    - cron: '0 21 * * *' # UTC 21시 = 한국 06시
+  workflow_dispatch: {} # Actions 탭에서 손으로도 실행 가능
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: 행사 수집
+        if: github.event_name != 'push'
+        env:
+          KOPIS_API_KEY: ${{ secrets.KOPIS_API_KEY }}
+          TOURAPI_KEY: ${{ secrets.TOURAPI_KEY }}
+        run: npm run collect
+
+      - name: 블로그 초안 만들기
+        if: github.event_name != 'push'
+        run: npm run draft
+
+      # 초안은 공개 저장소에 올리지 않고 실행 결과 파일로만 남긴다 (네이버 중복 문서 방지)
+      - name: 블로그 초안 내려받기용으로 저장
+        if: github.event_name != 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: blog-draft
+          path: drafts/
+          retention-days: 14
+
+      - name: 바뀐 데이터 저장
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "paju-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Seoul date +%F) 행사 업데이트"
+          git push
+
+      - name: 사이트 빌드
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          BASE_PATH: ${{ vars.BASE_PATH }}
+        run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,21 @@
+{
+  "name": "slice-of-paju",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "collect": "node --env-file-if-exists=.env scripts/collect.mjs",
+    "draft": "node scripts/draft.mjs",
+    "update": "npm run collect && npm run draft"
+  },
+  "dependencies": {
+    "astro": "^6.4.8",
+    "cheerio": "^1.2.0"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "updated": "2026-12-08",
+  "sources": {
+    "pajucf": "19건",
+    "kopis": "KOPIS_API_KEY 없음",
+    "tourapi": "TOURAPI_KEY 없음"
+  },
+  "events": [
+    {
+      "id": "pajucf-01-386",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "2026 꿈의 오케스트라 파주",
+      "kind": "교육·체험",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "place": "파주시민회관 대공연장, 소공연장, 다목적실 등",
+      "host": "파주문화재단",
+      "url": "https://www.pajucf.or.kr/business/01_view.php?no=386",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pajucf-01-8",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "혜음원지 방문자센터",
+      "kind": "행사",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "place": "혜음원지 방문자센터(파주시 광탄면 혜음로 430-31)",
+      "host": "파주문화재단",
+      "url": "https://www.pajucf.or.kr/business/01_view.php?no=8",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pajucf-01-557",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "모두함께 아티비티 결과전시 「우리가 지은 계절」",
+      "kind": "전시",
+      "start": "2026-11-26",
+      "end": "2026-12-10",
+      "place": "율곡문화학당 복도전시관",
+      "host": "파주문화재단",
+      "url": "https://www.pajucf.or.kr/business/01_view.php?no=557",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pajucf-02_1-561",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "찾아가는 문화하루 10회차 <MAGICAL HARMONY>",
+      "kind": "공연",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "place": "관내 초등학교",
+      "host": "파주문화재단",
+      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=561",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pajucf-02_1-547",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "2026 문화살롱 4회차 ＜팬텀부터 렌트까지: 올 댓 뮤지컬＞",
+      "kind": "공연",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "place": "문산행복센터 대공연장",
+      "host": "파주문화재단",
+      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=547",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pajucf-02_1-552",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "2026 제5회 시니어 한국민속춤제전",
+      "kind": "공연",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "place": "운정행복센터 공연장",
+      "host": "대관 공연",
+      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=552",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pajucf-02_1-560",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "파주시민을 위한 헤이리챔버오케스트라 송년음악회",
+      "kind": "공연",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "place": "솔가람아트홀",
+      "host": "대관 공연",
+      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=560",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pajucf-02_1-559",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "2026 파주필하모닉오케스트라와 함께하는 송년 음악회",
+      "kind": "공연",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "place": "운정행복센터 공연장",
+      "host": "대관 공연",
+      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=559",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pajucf-02_1-555",
+      "source": "pajucf",
+      "sourceName": "파주문화재단",
+      "title": "반짝반짝 빛나는 마술사의 방: 크리스마스의 비밀",
+      "kind": "공연",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "place": "운정행복센터 공연장",
+      "host": "대관 공연",
+      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=555",
+      "firstSeen": "2026-12-08"
+    }
+  ]
+}

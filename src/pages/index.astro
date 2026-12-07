@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import EventCard from '../components/EventCard.astro';
+import data from '../data/events.json';
+import { groupEvents, formatPeriod, todayKST, KINDS } from '../lib/events.js';
+
+// 빌드한 날 기준으로 나눈다 (매일 자동 빌드)
+const today = todayKST();
+const { weekend, dated, longRun } = groupEvents(data.events, today);
+const counts = Object.fromEntries(KINDS.map((k) => [k, dated.filter((e) => e.kind === k).length]));
+const wkLabel = formatPeriod({ start: weekend.from, end: weekend.to });
+---
+<Base>
+  <section class="hero">
+    <p class="eyebrow">{Number(today.slice(5, 7))}월 {Number(today.slice(8, 10))}일 업데이트</p>
+    <h1>이번 주말,<br />파주에서 뭐 하지?</h1>
+    <p class="lead">파주문화재단과 파주 곳곳의 공연·전시·축제를 매일 모아 둡니다.</p>
+  </section>
+
+  <section class="block">
+    <div class="block-head">
+      <h2>이번 주말 <small>{wkLabel}</small></h2>
+    </div>
+    {weekend.items.length ? (
+      <div class="grid">{weekend.items.map((e) => <EventCard e={e} />)}</div>
+    ) : (
+      <p class="empty">이번 주말에 잡힌 행사가 아직 없어요. 아래 일정도 둘러보세요.</p>
+    )}
+  </section>
+
+  <section class="block">
+    <div class="block-head">
+      <h2>다가오는 일정 <small>{dated.length}건</small></h2>
+      <div class="chips" role="group" aria-label="종류로 거르기">
+        <button class="chip on" data-filter="all">전체</button>
+        {KINDS.filter((k) => counts[k]).map((k) => (
+          <button class="chip" data-filter={k}>{k} {counts[k]}</button>
+        ))}
+      </div>
+    </div>
+    <div class="grid" id="upcoming">{dated.map((e) => <EventCard e={e} />)}</div>
+  </section>
+
+  {longRun.length > 0 && (
+    <section class="block">
+      <div class="block-head"><h2>언제 가도 좋은 곳 <small>상시 운영</small></h2></div>
+      <div class="grid">{longRun.map((e) => <EventCard e={e} />)}</div>
+    </section>
+  )}
+
+  <script>
+    const chips = document.querySelectorAll('.chip');
+    const cards = document.querySelectorAll('#upcoming .card');
+    chips.forEach((c) =>
+      c.addEventListener('click', () => {
+        chips.forEach((x) => x.classList.toggle('on', x === c));
+        const f = c.getAttribute('data-filter');
+        cards.forEach((card) => {
+          (card as HTMLElement).hidden = f !== 'all' && card.getAttribute('data-kind') !== f;
+        });
+      }),
+    );
+  </script>
+</Base>

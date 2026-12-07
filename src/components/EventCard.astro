@@ -1,0 +1,29 @@
+---
+import { formatPeriod, todayKST } from '../lib/events.js';
+interface Props { e: any }
+const { e } = Astro.props;
+const kindClass = {
+  공연: 'k-show', 전시: 'k-exhibit', 축제: 'k-fest', '교육·체험': 'k-class', 행사: 'k-event',
+}[e.kind] ?? 'k-event';
+// 이미 시작한 행사는 시작일 대신 마감일을 크게 보여 준다
+const ongoing = e.start < todayKST();
+const key = ongoing ? (e.end ?? e.start) : e.start;
+const m = Number(key.slice(5, 7));
+const d = Number(key.slice(8, 10));
+---
+<article class={`card ${kindClass}`} data-kind={e.kind}>
+  <div class="card-date" aria-hidden="true">
+    <span class="mm">{ongoing ? '진행 중' : `${m}월`}</span><span class="dd">{d}</span>{ongoing && <span class="until">{m}월까지</span>}
+  </div>
+  <div class="card-body">
+    <p class="card-meta">
+      <span class="badge">{e.kind}</span>
+      {e.pick && <span class="badge pick">퀄키파이 추천</span>}
+      <span class="period">{formatPeriod(e)}</span>
+    </p>
+    <h3><a href={e.url} target="_blank" rel="noopener">{e.title}</a></h3>
+    {e.place && <p class="place">{e.place}</p>}
+    {e.comment && <p class="comment">“{e.comment}”</p>}
+    <p class="src">{e.sourceName}{e.host && e.host !== e.sourceName ? ` · ${e.host}` : ''} ↗</p>
+  </div>
+</article>

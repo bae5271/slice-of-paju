@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+interface Props { title?: string; description?: string; active?: string }
+const {
+  title = 'Slice of Paju | 파주 행사·공연·여행 지도',
+  description = '파주문화재단, 파주시, 출판도시, 헤이리에서 열리는 행사와 공연을 매일 모아 보여드려요.',
+  active = 'events',
+} = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const nav = [
+  { key: 'events', label: '행사·공연', href: base },
+  { key: 'parks', label: '공원', href: null },
+  { key: 'library', label: '도서관', href: null },
+  { key: 'picks', label: '퀄키파이 추천', href: 'https://blog.naver.com/quirkify' },
+];
+---
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="logo" href={base}>
+          <span class="logo-mark" aria-hidden="true">◐</span>
+          <span><strong>Slice of Paju</strong><small>파주 여행 지도</small></span>
+        </a>
+        <nav aria-label="주 메뉴">
+          {nav.map((n) =>
+            n.href ? (
+              <a href={n.href} class={n.key === active ? 'on' : ''} {...(n.href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>{n.label}</a>
+            ) : (
+              <span class="soon" title="준비 중">{n.label}<em>준비 중</em></span>
+            )
+          )}
+        </nav>
+      </div>
+    </header>
+    <main class="wrap"><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>행사 정보는 각 기관의 공식 홈페이지와 공공데이터에서 매일 자동으로 모읍니다. 일정과 예매는 꼭 원문에서 다시 확인해 주세요.</p>
+        <p>출처: 파주문화재단 · KOPIS 공연예술통합전산망 · 한국관광공사 TourAPI</p>
+        <p>© Slice of Paju · <a href="https://blog.naver.com/quirkify" target="_blank" rel="noopener">퀄키파이 블로그</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
