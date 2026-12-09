@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sources": {
-    "pajucf": "실패(fetch failed) → 이전 9건 유지",
+    "pajucf": "19건",
     "kopis": "KOPIS_API_KEY 없음",
     "tourapi": "TOURAPI_KEY 없음"
   },
