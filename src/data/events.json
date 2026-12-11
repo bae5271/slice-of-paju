@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sources": {
-    "pajucf": "17건",
+    "pajucf": "실패(fetch failed) → 이전 9건 유지",
     "kopis": "KOPIS_API_KEY 없음",
     "tourapi": "TOURAPI_KEY 없음"
   },
@@ -30,32 +30,6 @@
       "place": "혜음원지 방문자센터(파주시 광탄면 혜음로 430-31)",
       "host": "파주문화재단",
       "url": "https://www.pajucf.or.kr/business/01_view.php?no=8",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pajucf-01-557",
-      "source": "pajucf",
-      "sourceName": "파주문화재단",
-      "title": "모두함께 아티비티 결과전시 「우리가 지은 계절」",
-      "kind": "전시",
-      "start": "2026-11-26",
-      "end": "2026-12-10",
-      "place": "율곡문화학당 복도전시관",
-      "host": "파주문화재단",
-      "url": "https://www.pajucf.or.kr/business/01_view.php?no=557",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pajucf-02_1-547",
-      "source": "pajucf",
-      "sourceName": "파주문화재단",
-      "title": "2026 문화살롱 4회차 ＜팬텀부터 렌트까지: 올 댓 뮤지컬＞",
-      "kind": "공연",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "place": "문산행복센터 대공연장",
-      "host": "파주문화재단",
-      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=547",
       "firstSeen": "2026-12-08"
     },
     {
