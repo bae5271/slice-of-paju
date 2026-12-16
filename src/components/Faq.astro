@@ -1,0 +1,13 @@
+---
+interface Props { heading?: string; items: { q: string; a: string }[] }
+const { heading = '자주 묻는 질문', items } = Astro.props;
+---
+<section class="block faq">
+  <div class="block-head"><h2>{heading}</h2></div>
+  {items.map((it) => (
+    <div class="faq-item">
+      <h3>{it.q}</h3>
+      <p>{it.a}</p>
+    </div>
+  ))}
+</section>

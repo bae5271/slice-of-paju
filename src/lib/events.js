@@ -26,6 +26,16 @@ export function weekendRange(today) {
 export const isLongRunning = (e) =>
   (new Date(e.end ?? e.start) - new Date(e.start)) / 86400e3 > 60;
 
+/** 도서관 프로그램 가운데 일주일 넘게 걸친 것(키트 수령·참여자 모집·장기 강좌)은 주말 나들이 글에서 뺀다 */
+export const isLongLibrary = (e) =>
+  e.source === 'library' && (new Date(e.end ?? e.start) - new Date(e.start)) / 86400e3 >= 7;
+
+/** 참여자 모집·접수 글, 이미 마감된 행사도 주말 나들이 목록에는 넣지 않는다 (다가오는 일정에는 남긴다) */
+export const isSignupOrFull = (e) => /모집|\[마감\]|\(마감\)|마감\s*$/.test(e.title);
+
+/** 주말 목록에서 뺄 것: 도서관 장기 프로그램, 모집·마감 글 */
+export const notForWeekend = (e) => isLongLibrary(e) || isSignupOrFull(e);
+
 export const overlaps = (e, from, to) => e.start <= to && (e.end ?? e.start) >= from;
 
 export function formatPeriod(e) {
@@ -37,10 +47,11 @@ export function formatPeriod(e) {
 export function groupEvents(events, today) {
   const visible = events.filter((e) => !e.hidden);
   const [wkFrom, wkTo] = weekendRange(today);
-  const longRun = visible.filter(isLongRunning);
+  // 상시 칸은 「언제 가도 좋은 곳」이라 모집 글은 넣지 않는다
+  const longRun = visible.filter((e) => isLongRunning(e) && !isSignupOrFull(e));
   const dated = visible.filter((e) => !isLongRunning(e));
   return {
-    weekend: { from: wkFrom, to: wkTo, items: dated.filter((e) => overlaps(e, wkFrom, wkTo)) },
+    weekend: { from: wkFrom, to: wkTo, items: dated.filter((e) => overlaps(e, wkFrom, wkTo) && !notForWeekend(e)) },
     dated,
     longRun,
   };

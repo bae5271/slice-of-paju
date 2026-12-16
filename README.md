@@ -8,7 +8,7 @@
 2. **블로그 초안** `npm run draft`: `drafts/YYYY-MM-DD-weekend.txt`에 「이번 주말 파주 뭐 하지」 초안을 만듭니다.
 3. **사이트 빌드** `npm run build`: `dist/`에 정적 사이트를 만듭니다.
 
-GitHub에 올리면 `.github/workflows/daily.yml`이 매일 오전 6시(한국 시간)에 이 세 단계를 실행하고 GitHub Pages에 배포합니다.
+GitHub에 올리면 `.github/workflows/daily.yml`이 매일 오전 7시(한국 시간)에 수집하고, 9시에 GitHub Pages에 배포합니다.
 
 블로그 초안은 공개 저장소에 올리지 않습니다. 네이버에 올릴 글이 먼저 검색에 잡혀 중복 문서로 판단되지 않도록 하기 위해서입니다. 초안은 저장소의 Actions 탭에서 그날 실행을 누르고, 아래쪽 Artifacts의 `blog-draft`를 내려받으면 됩니다. 내 컴퓨터에서 `npm run draft`를 실행해도 만들 수 있습니다.
 
@@ -17,10 +17,30 @@ GitHub에 올리면 `.github/workflows/daily.yml`이 매일 오전 6시(한국 �
 | 출처 | 내용 | 필요한 것 |
 |---|---|---|
 | 파주문화재단 pajucf.or.kr | 문화사업, 공연, 전시, 축제 목록 | 없음 (바로 동작) |
+| 파주시 문화관광포털 「이달의 문화행사」 | 파주시가 모으는 공연·전시·축제·체험 | 없음 |
+| 파주시도서관 18곳 | 도서관별 프로그램 목록 | 없음 |
+| 출판도시문화재단 | 진행 중인 행사 | 없음 |
 | KOPIS 공연예술통합전산망 | 파주시 공연 | 무료 인증키 `KOPIS_API_KEY` |
 | 한국관광공사 TourAPI | 경기도 행사·축제 중 주소가 파주인 것 | 무료 인증키 `TOURAPI_KEY` |
 
 인증키가 없는 출처는 건너뛰고, 한 출처가 실패하면 그 출처는 지난번 데이터를 유지합니다.
+
+### 새 소식 `npm run collect:news` → `src/data/news.json`
+
+파주시 문화관광포털 새소식(관광 분류), 헤이리예술마을 공지사항, 파주시도서관 18곳 공지사항을 모읍니다. 채용·입찰·위탁 같은 행정 공지는 뺍니다. 게시일이 60일 지난 글은 내립니다.
+
+방문할 기관 목록은 `data/agencies.json`에 있습니다(보기 쉬운 표: `design/agencies.md`). 기관은 이 파일만 고치면 추가·삭제됩니다.
+
+- `boards`: 게시판 목록 주소와 글 링크 규칙 → 공통 수집기 `scripts/news/generic.mjs`
+- `api`: 화면을 스크립트로 그리는 사이트의 데이터 주소 → `scripts/news/api.mjs`
+- `type: "library"`: 도서관 프로그램·공지 → `scripts/sources/library.mjs`
+- 경기관광공사 축제 중 파주 것은 행사로 들어갑니다 → `scripts/sources/ggtour.mjs`
+
+### 실행 시간
+
+- 한국 시간 **오전 7시**: 행사·새 소식 수집, 블로그 초안, 데이터 저장
+- 한국 시간 **오전 9시**: 사이트 빌드·배포
+- GitHub 예약 실행은 몇 분~수십 분 늦어질 수 있습니다.
 
 ### 인증키 받기
 

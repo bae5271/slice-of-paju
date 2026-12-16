@@ -4,11 +4,14 @@
 // [ ] 로 표시한 곳은 직접 채우는 자리다. 사진과 경험은 꼭 직접 넣는다.
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { groupEvents, formatPeriod, todayKST, addDays, overlaps, KINDS } from '../src/lib/events.js';
+import { groupEvents, formatPeriod, todayKST, addDays, overlaps, notForWeekend, KINDS } from '../src/lib/events.js';
 
 const today = process.argv[2] ?? todayKST();
 const data = JSON.parse(await fs.readFile('src/data/events.json', 'utf8'));
-const { weekend, dated, longRun } = groupEvents(data.events, today);
+const { weekend, dated: datedAll, longRun } = groupEvents(data.events, today);
+// 도서관 장기 프로그램, 모집·마감 글은 주말에 들를 일정이 아니라서 뺀다 (주말 목록은 groupEvents가 이미 뺌)
+const skipped = datedAll.filter(notForWeekend);
+const dated = datedAll.filter((e) => !notForWeekend(e));
 const weekEnd = addDays(weekend.to, 5); // 주말 + 다음 주 평일까지
 const nextWeek = dated.filter((e) => !overlaps(e, weekend.from, weekend.to) && overlaps(e, addDays(weekend.to, 1), weekEnd));
 
@@ -85,4 +88,4 @@ ${tags.map((t) => `#${t}`).join(' ')}
 await fs.mkdir('drafts', { recursive: true });
 const file = path.join('drafts', `${weekend.from}-weekend.txt`);
 await fs.writeFile(file, body);
-console.log(`[draft] ${file} (이번 주말 ${weekend.items.length}건, 다음 주 ${nextWeek.length}건)`);
+console.log(`[draft] ${file} (이번 주말 ${weekend.items.length}건, 다음 주 ${nextWeek.length}건, 장기 프로그램·모집·마감 ${skipped.length}건 제외)`);

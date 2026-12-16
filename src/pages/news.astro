@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsList from '../components/NewsList.astro';
+import news from '../data/news.json';
+import Faq from '../components/Faq.astro';
+import { GROUPS, newsGroup } from '../lib/news.js';
+
+const counts = Object.fromEntries(GROUPS.map((g) => [g, news.items.filter((it) => newsGroup(it) === g).length]));
+const upd = news.updated;
+const faq = [
+  { q: '파주 새 소식은 얼마나 자주 갱신되나요?', a: '매일 아침 시청, 도서관, 관광지, 문화기관 게시판을 확인해 새 글을 모아요.' },
+  { q: '소식 제목을 누르면 어디로 가나요?', a: '해당 기관 게시판의 원문으로 이동해요. 자세한 내용과 첨부는 원문에서 확인해 주세요.' },
+  { q: '새 소식을 알림으로 받을 수 있나요?', a: 'RSS 주소로 구독하면 새 소식을 RSS 앱에서 받아볼 수 있어요.' },
+];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: '파주 새 소식', inLanguage: 'ko-KR', dateModified: upd },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '행사·공연' }, { '@type': 'ListItem', position: 2, name: '새 소식' }] },
+];
+---
+<Base title="파주 새 소식 | Slice of Paju" description="파주시청, 도서관, 헤이리, 출판도시, 임진각 등 파주 기관의 공지와 소식을 매일 모아 보여드려요." active="news" path="news/" jsonLd={ld}>
+  <section class="hero">
+    <p class="eyebrow">{Number(upd.slice(5, 7))}월 {Number(upd.slice(8, 10))}일 업데이트</p>
+    <h1>파주 새 소식</h1>
+    <p class="lead">시청, 도서관, 관광지, 문화기관 게시판에 올라온 글을 매일 아침 모아요. 제목을 누르면 원문으로 갑니다.</p>
+  </section>
+
+  <section class="block">
+    <div class="block-head">
+      <h2>최근 소식 <small>{news.items.length}건</small></h2>
+      <div class="chips" role="group" aria-label="기관 종류로 거르기">
+        <button class="chip on" data-filter="all">전체</button>
+        {GROUPS.filter((g) => counts[g]).map((g) => (
+          <button class="chip" data-filter={g}>{g} {counts[g]}</button>
+        ))}
+      </div>
+    </div>
+    <NewsList items={news.items} showUndated />
+  </section>
+
+  <Faq items={faq} />
+
+  <script>
+    const chips = document.querySelectorAll('.chip');
+    chips.forEach((c) =>
+      c.addEventListener('click', () => {
+        chips.forEach((x) => x.classList.toggle('on', x === c));
+        const f = c.getAttribute('data-filter');
+        document.querySelectorAll('.news-day').forEach((day) => {
+          let shown = 0;
+          day.querySelectorAll('li').forEach((li) => {
+            const hide = f !== 'all' && li.getAttribute('data-group') !== f;
+            (li as HTMLElement).hidden = hide;
+            if (!hide) shown++;
+          });
+          (day as HTMLElement).hidden = shown === 0;
+        });
+      }),
+    );
+  </script>
+</Base>

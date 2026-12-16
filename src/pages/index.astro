@@ -2,15 +2,29 @@
 import Base from '../layouts/Base.astro';
 import EventCard from '../components/EventCard.astro';
 import data from '../data/events.json';
+import news from '../data/news.json';
+import NewsList from '../components/NewsList.astro';
+import Faq from '../components/Faq.astro';
 import { groupEvents, formatPeriod, todayKST, KINDS } from '../lib/events.js';
 
 // 빌드한 날 기준으로 나눈다 (매일 자동 빌드)
 const today = todayKST();
 const { weekend, dated, longRun } = groupEvents(data.events, today);
 const counts = Object.fromEntries(KINDS.map((k) => [k, dated.filter((e) => e.kind === k).length]));
+// 첫 화면에는 날짜가 있는 최근 소식만 8건
+const latestNews = news.items.filter((it) => it.date).slice(0, 8);
 const wkLabel = formatPeriod({ start: weekend.from, end: weekend.to });
+const faq = [
+  { q: '이번 주말 파주에서 열리는 행사는 어디서 보나요?', a: `이 페이지 맨 위 「이번 주말」 칸에 ${wkLabel} 행사를 모았어요. 공연, 전시, 축제, 체험을 종류별로 거를 수 있어요.` },
+  { q: '행사 정보는 어디서 가져오나요?', a: '파주문화재단, 파주시, KOPIS 공연예술통합전산망, 한국관광공사 TourAPI와 파주 기관 게시판에서 매일 자동으로 모아요.' },
+  { q: '예매나 일정은 여기서 확정되나요?', a: '아니요. 카드를 누르면 기관 원문으로 이동하니, 일정과 예매는 원문에서 다시 확인해 주세요.' },
+];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '행사·공연' }] },
+];
 ---
-<Base>
+<Base path="" jsonLd={ld}>
   <section class="hero">
     <p class="eyebrow">{Number(today.slice(5, 7))}월 {Number(today.slice(8, 10))}일 업데이트</p>
     <h1>이번 주말,<br />파주에서 뭐 하지?</h1>
@@ -26,6 +40,14 @@ const wkLabel = formatPeriod({ start: weekend.from, end: weekend.to });
     ) : (
       <p class="empty">이번 주말에 잡힌 행사가 아직 없어요. 아래 일정도 둘러보세요.</p>
     )}
+  </section>
+
+  <section class="block">
+    <div class="block-head">
+      <h2>파주 새 소식 <small>기관 공지</small></h2>
+      <a class="more" href={`${import.meta.env.BASE_URL.replace(/\/?$/, '/')}news/`}>전체 소식 보기 →</a>
+    </div>
+    <NewsList items={latestNews} />
   </section>
 
   <section class="block">
@@ -47,6 +69,8 @@ const wkLabel = formatPeriod({ start: weekend.from, end: weekend.to });
       <div class="grid">{longRun.map((e) => <EventCard e={e} />)}</div>
     </section>
   )}
+
+  <Faq items={faq} />
 
   <script>
     const chips = document.querySelectorAll('.chip');

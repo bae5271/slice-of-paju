@@ -1,18 +1,59 @@
 ---
 import '../styles/global.css';
-interface Props { title?: string; description?: string; active?: string }
+interface Props {
+  title?: string;
+  description?: string;
+  active?: string;
+  path?: string; // base 뒤의 경로 예: 'news/'
+  jsonLd?: Record<string, unknown>[];
+  published?: string;
+  modified?: string;
+}
+const SITE_NAME = 'Slice of Paju';
 const {
   title = 'Slice of Paju | 파주 행사·공연·여행 지도',
-  description = '파주문화재단, 파주시, 출판도시, 헤이리에서 열리는 행사와 공연을 매일 모아 보여드려요.',
+  description = '파주문화재단, 파주시, 출판도시, 헤이리에서 열리는 행사와 공연, 전시를 매일 모아 이번 주말 일정까지 보여드려요.',
   active = 'events',
+  path = '',
+  jsonLd = [],
 } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const origin = Astro.site ? Astro.site.origin : '';
+const abs = (p: string) => `${origin}${base}${p}`;
+const pageUrl = origin ? abs(path) : '';
+const ogImage = origin ? abs('og-image.png') : '';
+const contactEmail = import.meta.env.PUBLIC_CONTACT_EMAIL || '';
 const nav = [
   { key: 'events', label: '행사·공연', href: base },
+  { key: 'news', label: '새 소식', href: `${base}news/` },
   { key: 'parks', label: '공원', href: null },
   { key: 'library', label: '도서관', href: null },
-  { key: 'picks', label: '퀄키파이 추천', href: 'https://blog.naver.com/quirkify' },
+  { key: 'picks', label: '퀄키파이 추천', href: null },
+  { key: 'contact', label: '문의', href: `${base}contact/` },
 ];
+const orgLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: SITE_NAME,
+      url: origin ? abs('') : undefined,
+      inLanguage: 'ko-KR',
+      description,
+    },
+    {
+      '@type': 'Organization',
+      name: SITE_NAME,
+      url: origin ? abs('') : undefined,
+      logo: origin ? abs('favicon.svg') : undefined,
+      email: contactEmail || undefined,
+      contactPoint: contactEmail
+        ? { '@type': 'ContactPoint', contactType: 'customer support', email: contactEmail, availableLanguage: 'ko' }
+        : undefined,
+    },
+  ],
+};
+const lds = [orgLd, ...jsonLd];
 ---
 <html lang="ko">
   <head>
@@ -20,10 +61,24 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {pageUrl && <link rel="canonical" href={pageUrl} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="ko_KR" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
+    {pageUrl && <meta property="og:url" content={pageUrl} />}
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    {ogImage && <meta property="og:image:width" content="1200" />}
+    {ogImage && <meta property="og:image:height" content="630" />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {ogImage && <meta name="twitter:image" content={ogImage} />}
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} 새 소식`} href={`${base}rss.xml`} />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    {lds.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
   </head>
   <body>
     <header class="site-header">
@@ -35,7 +90,7 @@ const nav = [
         <nav aria-label="주 메뉴">
           {nav.map((n) =>
             n.href ? (
-              <a href={n.href} class={n.key === active ? 'on' : ''} {...(n.href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>{n.label}</a>
+              <a href={n.href} class={n.key === active ? 'on' : ''}>{n.label}</a>
             ) : (
               <span class="soon" title="준비 중">{n.label}<em>준비 중</em></span>
             )
@@ -47,8 +102,12 @@ const nav = [
     <footer class="site-footer">
       <div class="wrap">
         <p>행사 정보는 각 기관의 공식 홈페이지와 공공데이터에서 매일 자동으로 모읍니다. 일정과 예매는 꼭 원문에서 다시 확인해 주세요.</p>
-        <p>출처: 파주문화재단 · KOPIS 공연예술통합전산망 · 한국관광공사 TourAPI</p>
-        <p>© Slice of Paju · <a href="https://blog.naver.com/quirkify" target="_blank" rel="noopener">퀄키파이 블로그</a></p>
+        <p>출처: 파주문화재단 · KOPIS 공연예술통합전산망 · 한국관광공사 TourAPI · 파주시와 파주 기관 누리집 게시판</p>
+        <p>
+          © Slice of Paju · <a href={`${base}contact/`}>문의하기</a>
+          {contactEmail && <> · <a href={`mailto:${contactEmail}`}>{contactEmail}</a></>}
+          · <a href={`${base}rss.xml`}>RSS</a>
+        </p>
       </div>
     </footer>
   </body>

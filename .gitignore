@@ -25,3 +25,17 @@ pnpm-debug.log*
 
 # 블로그 초안 (공개 저장소에 올리지 않음)
 drafts/
+
+# 개인 자료 (공개 저장소에 올리지 않음)
+# 사진 폴더 목록·글감 메모·할 일 목록에는 개인 사진 폴더 이름이 들어 있다
+data/photos/photo-inventory.csv
+design/photo-topics.md
+design/user-todo.md
+design/drafts/
+# 쓰지 않는 영상 원본 (용량 큼)
+design/_archive/
+
+# 작업 메모·시안·원자료는 내 컴퓨터에만 둔다 (빌드에 필요한 기관 목록만 올림)
+design/
+data/*
+!data/agencies.json

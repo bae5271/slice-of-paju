@@ -25,13 +25,22 @@ export function daysBetween(a, b) {
   return Math.round((new Date(b) - new Date(a)) / 86400e3);
 }
 
-export async function fetchText(url, { retries = 2 } = {}) {
+/** encoding: 'euc-kr' 처럼 UTF-8이 아닌 옛 사이트용 */
+/** body 를 주면 POST(폼 전송)로, json 을 주면 POST(JSON)로 보낸다 */
+export async function fetchText(url, { retries = 2, encoding, body, json } = {}) {
+  if (json) body = JSON.stringify(json);
+  const type = json ? 'application/json' : 'application/x-www-form-urlencoded';
   let lastErr;
   for (let i = 0; i <= retries; i++) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+      const res = await fetch(url, {
+        headers: { 'User-Agent': UA, ...(body ? { 'Content-Type': type } : {}) },
+        ...(body ? { method: 'POST', body } : {}),
+        signal: AbortSignal.timeout(20000),
+      });
       if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
-      return await res.text();
+      if (!encoding) return await res.text();
+      return new TextDecoder(encoding).decode(await res.arrayBuffer());
     } catch (e) {
       lastErr = e;
       await new Promise((r) => setTimeout(r, 1000 * (i + 1)));

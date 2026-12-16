@@ -1,0 +1,35 @@
+---
+// 날짜를 왼쪽에 두고 그날 올라온 소식을 줄로 늘어놓는다
+import { byDay, formatDay, newsGroup } from '../lib/news.js';
+interface Props { items: any[]; showUndated?: boolean }
+const { items, showUndated = false } = Astro.props;
+const { days, undated } = byDay(items);
+---
+<div class="news">
+  {days.map(({ date, list }) => (
+    <div class="news-day" data-day={date}>
+      <p class="news-date">{formatDay(date)}</p>
+      <ul>
+        {list.map((it) => (
+          <li data-group={newsGroup(it)}>
+            <a href={it.url} target="_blank" rel="noopener">{it.title}</a>
+            <span class="news-src">{it.agency}{it.by ? ` · ${it.by}` : ''}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ))}
+  {showUndated && undated.length > 0 && (
+    <div class="news-day" data-day="">
+      <p class="news-date">날짜 없음</p>
+      <ul>
+        {undated.map((it) => (
+          <li data-group={newsGroup(it)}>
+            <a href={it.url} target="_blank" rel="noopener">{it.title}</a>
+            <span class="news-src">{it.agency}{it.by ? ` · ${it.by}` : ''}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+</div>

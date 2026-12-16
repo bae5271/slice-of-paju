@@ -81,6 +81,20 @@ nav .soon em { font-style: normal; font-size: 10px; margin-left: 4px; }
 .comment { margin: 6px 0 0; font-size: 14px; color: var(--accent); }
 .src { margin: 6px 0 0; font-size: 12px; color: #9aa09d; }
 
+/* 새 소식: 날짜 칸 + 줄 목록 */
+.more { font-size: 14px; color: var(--accent); text-decoration: none; }
+.more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.news-day { display: grid; grid-template-columns: 88px 1fr; border-top: 1px solid var(--ink); padding: 14px 0 6px; }
+.news-day:last-child { border-bottom: 1px solid var(--line); }
+.news-day[hidden], .news-day li[hidden] { display: none; }
+.news-date { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -.01em; }
+.news-day ul { list-style: none; margin: 0; padding: 0; }
+.news-day li { display: flex; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; padding: 0 0 10px; }
+.news-day li + li { border-top: 1px solid var(--line); padding-top: 10px; }
+.news-day li a { font-size: 16px; font-weight: 500; text-decoration: none; min-width: 0; }
+.news-day li a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.news-src { font-size: 13px; color: var(--muted); }
+
 /* 바닥글 */
 .site-footer { margin-top: 48px; border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 13px; color: var(--muted); }
 .site-footer p { margin: 4px 0; }
@@ -88,4 +102,12 @@ nav .soon em { font-style: normal; font-size: 10px; margin-left: 4px; }
 @media (max-width: 560px) {
   .hero { padding-top: 36px; }
   .grid { grid-template-columns: 1fr; }
+  .news-day { grid-template-columns: 1fr; gap: 6px; }
 }
+
+/* 질문·답 */
+.faq-item { padding: 14px 0; border-top: 1px dashed var(--line); }
+.faq-item h3 { margin: 0 0 6px; font-size: 1rem; }
+.faq-item p { margin: 0; color: var(--muted); line-height: 1.7; }
+.contact-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+.contact-list a { color: var(--accent); font-weight: 600; }

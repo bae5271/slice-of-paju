@@ -1,0 +1,471 @@
+{
+  "_설명": "매일 오전 7시에 차례로 방문하는 파주 기관 목록. boards는 공통 게시판 수집기(scripts/news/generic.mjs) 설정, events는 행사 전용 수집기 이름, type: library 는 도서관 수집기가 읽는다. 기관을 늘리거나 뺄 때 이 파일만 고친다.",
+  "agencies": [
+    {
+      "id": "paju-city",
+      "name": "파주시청",
+      "group": "시청·시 기관",
+      "home": "https://www.paju.go.kr",
+      "boards": [
+        {
+          "url": "https://www.paju.go.kr/user/board/BD_board.list.do?bbsCd=2001",
+          "onclick": true,
+          "link": "jsView\\('2001',\\s*'(\\d+)'",
+          "view": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq={id}",
+          "title": "strong.subject",
+          "date": "ul.article-info",
+          "keep": "축제|행사|공연|전시|체험|개장|개최|휴장|휴관|버스|노선|교통|주차|캠핑|물놀이|썰매|공원|도서관|관광|여행|투어|장터|마켓|무료|운영 안내"
+        }
+      ],
+      "note": "새소식 전체 중 나들이·교통 관련 제목만"
+    },
+    {
+      "id": "pajutour-news",
+      "name": "파주시 문화관광포털",
+      "group": "시청·시 기관",
+      "home": "https://tour.paju.go.kr",
+      "boards": [
+        {
+          "url": "https://tour.paju.go.kr/user/board/BD_board.list.do?bbsCd=2001&q_ctgCd=1003",
+          "onclick": true,
+          "link": "jsView\\('2001',\\s*'(\\d+)'",
+          "view": "https://tour.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq={id}",
+          "title": "strong.subject",
+          "date": "ul.article-info"
+        }
+      ],
+      "events": "pajutour",
+      "note": "행사는 「이달의 문화행사」 수집기(pajutour)가 따로 모음"
+    },
+    {
+      "id": "paju-agri",
+      "name": "파주시 농업기술센터",
+      "group": "시청·시 기관",
+      "home": "https://agri.paju.go.kr",
+      "boards": [
+        {
+          "url": "https://agri.paju.go.kr/user/board/BD_board.list.do?bbsCd=2001&q_ctgCd=1018",
+          "onclick": true,
+          "link": "jsView\\('2001',\\s*'(\\d+)'",
+          "view": "https://agri.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq={id}",
+          "title": "strong.subject",
+          "date": "ul.article-info",
+          "keep": "축제|체험|행사|장터|농장|교육|모집"
+        }
+      ],
+      "note": "농사 지원 공지가 대부분이라 축제·체험·장터 같은 제목만 남김. 0건인 날이 많음"
+    },
+    {
+      "id": "paju-lll",
+      "name": "파주시 평생학습관",
+      "group": "시청·시 기관",
+      "home": "https://lll.paju.go.kr",
+      "boards": [
+        {
+          "url": "https://lll.paju.go.kr/user/board/BD_board.list.do?bbsCd=2001&q_ctgCd=1004",
+          "onclick": true,
+          "link": "jsView\\('2001',\\s*'(\\d+)'",
+          "view": "https://lll.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq={id}",
+          "title": "strong.subject",
+          "date": "ul.article-info"
+        }
+      ]
+    },
+    {
+      "id": "parking",
+      "name": "파주파킹(공영주차장)",
+      "group": "시청·시 기관",
+      "home": "https://parking.paju.go.kr",
+      "api": "parking",
+      "note": "글마다 주소가 없어 공지 목록으로 연결"
+    },
+    {
+      "id": "pajucf",
+      "name": "파주문화재단",
+      "group": "문화·예술",
+      "home": "https://www.pajucf.or.kr",
+      "events": "pajucf",
+      "boards": []
+    },
+    {
+      "id": "ggtour",
+      "name": "경기관광공사 축제·행사",
+      "group": "문화·예술",
+      "home": "https://ggtour.or.kr/travel-info/festival",
+      "events": "ggtour",
+      "note": "경기도 전체 중 파주 지역 코드만"
+    },
+    {
+      "id": "pajucc",
+      "name": "파주문화원",
+      "group": "문화·예술",
+      "home": "https://pajucc.or.kr",
+      "boards": [
+        {
+          "url": "https://pajucc.or.kr/opensquare/news01.html",
+          "link": "iKeyNum=(\\d+)"
+        }
+      ]
+    },
+    {
+      "id": "heyri",
+      "name": "헤이리예술마을",
+      "group": "문화·예술",
+      "home": "https://www.heyri.net",
+      "boards": [
+        {
+          "url": "https://www.heyri.net/news",
+          "link": "bmode=view&idx=(\\d+)",
+          "title": "span"
+        },
+        {
+          "url": "https://www.heyri.net/mynews",
+          "link": "/mynews/\\?.*bmode=view&(?:amp;)?idx=(\\d+)",
+          "title": ".title",
+          "date": "small.date",
+          "who": ".writer"
+        }
+      ],
+      "note": "마을 공지 + 「회원 소식」(입주 갤러리·미술관 전시 소식)"
+    },
+    {
+      "id": "bookcity",
+      "name": "출판도시문화재단 · 지혜의숲",
+      "group": "책·출판",
+      "home": "https://www.pajubookcity.org",
+      "events": "bookcity",
+      "boards": [
+        {
+          "url": "https://www.forestofwisdom.or.kr/notice/lists",
+          "link": "/notice/view/(\\d+)",
+          "title": ".tit",
+          "date": ".date"
+        }
+      ],
+      "note": "행사일정 달력(시작·끝 날짜) + 올해행사 목록. 공지는 지혜의숲과 같은 게시판"
+    },
+    {
+      "id": "bookcity-tenants",
+      "name": "파주출판도시 입주기업협의회",
+      "group": "책·출판",
+      "home": "https://bookcity.or.kr",
+      "boards": [
+        {
+          "url": "https://bookcity.or.kr/bbs/board.php?bo_table=tenant_news",
+          "link": "bo_table=tenant_news&(?:amp;)?wr_id=(\\d+)",
+          "title": "h3"
+        },
+        {
+          "url": "https://bookcity.or.kr/bbs/board.php?bo_table=notice",
+          "link": "bo_table=notice&(?:amp;)?wr_id=(\\d+)",
+          "keep": "행사|축제|전시|공연|체험|개방|통제|교통|주차|버스|도로|휴관|운영"
+        }
+      ],
+      "note": "입주사(미메시스 아트 뮤지엄 등) 전시·행사 소식 + 공지 중 행사·교통 관련만"
+    },
+    {
+      "id": "dmz-tour",
+      "name": "파주 DMZ 평화관광",
+      "group": "관광지",
+      "home": "https://dmz.paju.go.kr:8443",
+      "boards": [
+        {
+          "url": "https://dmz.paju.go.kr:8443/Home/H30000/H30100/boardList",
+          "link": "board_key=(\\d+)"
+        }
+      ]
+    },
+    {
+      "id": "gondola",
+      "name": "임진각 평화곤돌라",
+      "group": "관광지",
+      "home": "https://www.dmzgondola.com",
+      "boards": [
+        {
+          "url": "https://www.dmzgondola.com/customer_center/notice.html",
+          "link": "board_name=notice&(?:amp;)?gotopage=\\d+&(?:amp;)?no=(\\d+)"
+        },
+        {
+          "url": "https://www.dmzgondola.com/event/event.html",
+          "link": "board_name=event&(?:amp;)?(?:s_list_kind=&(?:amp;)?)?gotopage=\\d+&(?:amp;)?no=(\\d+)",
+          "title": ".tit",
+          "nodate": true
+        }
+      ]
+    },
+    {
+      "id": "abductions625",
+      "name": "국립6.25전쟁납북자기념관",
+      "group": "관광지",
+      "home": "https://www.abductions625.go.kr",
+      "boards": [
+        {
+          "url": "https://www.abductions625.go.kr/user/bbs/BD_selectBbsList.do?q_bbsCode=1002&q_clCode=1",
+          "link": "q_bbscttSn=(\\d+)"
+        }
+      ]
+    },
+    {
+      "id": "nfm-paju",
+      "name": "국립민속박물관 파주",
+      "group": "관광지",
+      "home": "https://www.nfm.go.kr/paju/main",
+      "api": "nfmPaju",
+      "events": "nfmpaju",
+      "note": "새소식 + 교육 프로그램·보존과학 전시(행사)"
+    },
+    {
+      "id": "gg-dmz",
+      "name": "경기도 DMZ 포털",
+      "group": "관광지",
+      "home": "https://dmz.gg.go.kr",
+      "boards": [
+        {
+          "url": "https://dmz.gg.go.kr/main.do",
+          "link": "boardView\\.do\\?bsIdx=1&(?:amp;)?bIdx=(\\d+)"
+        }
+      ],
+      "note": "임진각 평화누리 행사 공지. 첫 화면의 최근 공지를 읽음 (김포·연천 소식도 섞임)"
+    },
+    {
+      "id": "pajumaru",
+      "name": "장단콩웰빙마루",
+      "group": "관광지",
+      "home": "https://pajumaru.com",
+      "boards": [
+        {
+          "url": "https://pajumaru.com/html/notice.asp",
+          "link": "notice_view\\.asp\\?idx=(\\d+)",
+          "encoding": "euc-kr"
+        }
+      ],
+      "note": "이벤트 게시판은 포스터 그림뿐이라 공지사항 게시판을 읽음"
+    },
+    {
+      "id": "pjcitytour",
+      "name": "파주시티투어",
+      "group": "관광지",
+      "home": "https://www.pjcitytour.kr",
+      "api": "pjcitytour"
+    },
+    {
+      "id": "pcy",
+      "name": "파주시청소년재단",
+      "group": "아이·가족",
+      "home": "https://www.pcy.or.kr",
+      "boards": [
+        {
+          "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice",
+          "link": "bo_table=notice&(?:amp;)?wr_id=(\\d+)"
+        }
+      ]
+    },
+    {
+      "id": "pajuscc",
+      "name": "파주시 육아종합지원센터",
+      "group": "아이·가족",
+      "home": "https://www.pajuscc.or.kr",
+      "boards": [
+        {
+          "url": "https://www.pajuscc.or.kr/bbs/board.php?bo_table=s4_1",
+          "link": "/s4_1/(\\d+)$"
+        }
+      ]
+    },
+    {
+      "id": "pajusports",
+      "name": "파주시체육회",
+      "group": "아이·가족",
+      "home": "https://pajusports.co.kr",
+      "api": "pajusports",
+      "note": "시민체육대회·걷기대회 같은 대회 안내"
+    },
+    {
+      "id": "lib-jalib",
+      "name": "파주시 중앙도서관",
+      "type": "library",
+      "code": "jalib",
+      "programs": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/jalib/menu/10070/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-grlib",
+      "name": "파주시 가람도서관",
+      "type": "library",
+      "code": "grlib",
+      "programs": "https://lib.paju.go.kr/grlib/menu/11211/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/grlib/menu/11210/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-ghlib",
+      "name": "파주시 교하도서관",
+      "type": "library",
+      "code": "ghlib",
+      "programs": "https://lib.paju.go.kr/ghlib/menu/10759/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/ghlib/menu/10758/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/ghlib/menu/10765/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-hulib",
+      "name": "파주시 한울도서관",
+      "type": "library",
+      "code": "hulib",
+      "programs": "https://lib.paju.go.kr/hulib/menu/12209/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/hulib/menu/12208/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/hulib/menu/12215/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-bwlib",
+      "name": "파주시 법원도서관",
+      "type": "library",
+      "code": "bwlib",
+      "programs": "https://lib.paju.go.kr/bwlib/menu/10526/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/bwlib/menu/10525/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/bwlib/menu/10534/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-mslib",
+      "name": "파주시 문산도서관",
+      "type": "library",
+      "code": "mslib",
+      "programs": "https://lib.paju.go.kr/mslib/menu/10296/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/mslib/menu/10295/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/mslib/menu/10304/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-jslib",
+      "name": "파주시 적성도서관",
+      "type": "library",
+      "code": "jslib",
+      "programs": "https://lib.paju.go.kr/jslib/menu/10641/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/jslib/menu/10640/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/jslib/menu/10647/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-gclib",
+      "name": "파주시 금촌도서관",
+      "type": "library",
+      "code": "gclib",
+      "programs": "https://lib.paju.go.kr/gclib/menu/10187/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/gclib/menu/10186/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/gclib/menu/10191/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-mplib",
+      "name": "파주시 물푸레도서관",
+      "type": "library",
+      "code": "mplib",
+      "programs": "https://lib.paju.go.kr/mplib/menu/11553/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/mplib/menu/11552/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/mplib/menu/11559/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-gclib3",
+      "name": "파주시 솔빛도서관",
+      "type": "library",
+      "code": "gclib3",
+      "programs": "https://lib.paju.go.kr/gclib3/menu/11440/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/gclib3/menu/11439/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/gclib3/menu/11446/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-jrlib",
+      "name": "파주시 조리도서관",
+      "type": "library",
+      "code": "jrlib",
+      "programs": "https://lib.paju.go.kr/jrlib/menu/11325/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/jrlib/menu/11324/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/jrlib/menu/11333/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-hslib",
+      "name": "파주시 해솔도서관",
+      "type": "library",
+      "code": "hslib",
+      "programs": "https://lib.paju.go.kr/hslib/menu/10987/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/hslib/menu/10986/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/hslib/menu/10992/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-hblib",
+      "name": "파주시 한빛도서관",
+      "type": "library",
+      "code": "hblib",
+      "programs": "https://lib.paju.go.kr/hblib/menu/10873/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/hblib/menu/10872/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/hblib/menu/10878/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-thlib",
+      "name": "파주시 탄현도서관",
+      "type": "library",
+      "code": "thlib",
+      "programs": "https://lib.paju.go.kr/thlib/menu/11097/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/thlib/menu/11096/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/thlib/menu/11103/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-wllib",
+      "name": "파주시 월롱도서관",
+      "type": "library",
+      "code": "wllib",
+      "programs": "https://lib.paju.go.kr/wllib/menu/12632/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/wllib/menu/12631/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/wllib/menu/12638/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-gtlib",
+      "name": "파주시 광탄도서관",
+      "type": "library",
+      "code": "gtlib",
+      "programs": "https://lib.paju.go.kr/gtlib/menu/13207/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/gtlib/menu/13206/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/gtlib/menu/13215/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-pplib",
+      "name": "파주시 파평도서관",
+      "type": "library",
+      "code": "pplib",
+      "programs": "https://lib.paju.go.kr/pplib/menu/12098/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/pplib/menu/12097/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/pplib/menu/12104/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    },
+    {
+      "id": "lib-srlib",
+      "name": "파주시 술이홀도서관",
+      "type": "library",
+      "code": "srlib",
+      "programs": "https://lib.paju.go.kr/srlib/menu/12750/program/30015/lectureList.do",
+      "calendar": "https://lib.paju.go.kr/srlib/menu/12749/program/30014/calendar.do",
+      "notices": "https://lib.paju.go.kr/srlib/menu/12755/bbs/20001/bbsPostList.do",
+      "group": "도서관"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "파주도시공사",
+      "home": "https://www.pajuuc.or.kr",
+      "why": "첫 화면이 서비스 바로가기 모음이고 공지 게시판이 없음. 캠핑장·주차 소식은 파주파킹·시청 새소식으로 들어옴"
+    }
+  ]
+}
