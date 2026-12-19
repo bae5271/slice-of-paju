@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "sources": {
-    "pajucf": "12건",
+    "pajucf": "실패(fetch failed) → 이전 6건 유지",
     "kopis": "KOPIS_API_KEY 없음",
     "tourapi": "TOURAPI_KEY 없음"
   },
@@ -31,32 +31,6 @@
       "host": "파주문화재단",
       "url": "https://www.pajucf.or.kr/business/01_view.php?no=8",
       "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pajucf-02_1-559",
-      "source": "pajucf",
-      "sourceName": "파주문화재단",
-      "title": "2026 파주필하모닉오케스트라와 함께하는 송년 음악회",
-      "kind": "공연",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "place": "운정행복센터 공연장",
-      "host": "대관 공연",
-      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=559",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pajucf-02_1-565",
-      "source": "pajucf",
-      "sourceName": "파주문화재단",
-      "title": "파주시의사회 송년자선음악회 <겨울밤, 서로에게>",
-      "kind": "공연",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "place": "솔가람아트홀",
-      "host": "대관 공연",
-      "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=565",
-      "firstSeen": "2026-12-10"
     },
     {
       "id": "pajucf-02_1-555",
