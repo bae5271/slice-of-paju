@@ -1,72 +1,289 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-24",
   "sources": {
     "paju-city": "2건",
     "pajutour-news": "8건",
-    "paju-agri": "0건",
+    "paju-agri": "1건",
     "paju-lll": "8건",
-    "parking": "23건",
-    "pajucc": "1건",
+    "parking": "25건",
+    "pajucc": "실패(파주문화원: 글을 하나도 못 읽음 (페이지 구조가 바뀌었을 수 있음)) → 이전 1건 유지",
     "heyri": "30건",
     "bookcity": "20건",
     "bookcity-tenants": "11건",
     "dmz-tour": "20건",
-    "gondola": "10건",
+    "gondola": "11건",
     "abductions625": "10건",
     "nfm-paju": "15건",
     "gg-dmz": "4건",
     "pajumaru": "10건",
-    "pjcitytour": "10건",
+    "pjcitytour": "실패(HTTP 403 https://www.pjcitytour.kr/support/notice) → 이전 1건 유지",
     "pcy": "12건",
     "pajuscc": "15건",
     "pajusports": "15건",
-    "library": "23건"
+    "library": "22건"
   },
   "items": [
     {
-      "id": "pcy-5163",
-      "source": "pcy",
-      "agency": "파주시청소년재단",
-      "title": "10/19(토) 7층 이용제한 안내",
-      "date": "2026-12-09",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5163",
-      "firstSeen": "2026-12-09"
+      "id": "gondola-255",
+      "source": "gondola",
+      "agency": "임진각 평화곤돌라",
+      "title": "2027년 01월 18일 - 1월 20일 국가안전검사일 휴장 안내",
+      "date": "2026-12-24",
+      "url": "https://www.dmzgondola.com/customer_center/notice-view.html?search_kind=&search_text=&board_name=notice&gotopage=1&no=255",
+      "firstSeen": "2026-12-24"
     },
     {
-      "id": "pcy-5161",
+      "id": "pcy-5176",
       "source": "pcy",
       "agency": "파주시청소년재단",
-      "title": "2층, 놀이마루 이용제한 안내",
-      "date": "2026-12-09",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5161",
-      "firstSeen": "2026-12-09"
+      "title": "2027년 교하청소년문화의집 자치기구 신입회원 모집",
+      "date": "2026-12-23",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5176",
+      "firstSeen": "2026-12-24"
     },
     {
-      "id": "pcy-5162",
+      "id": "pcy-5175",
       "source": "pcy",
       "agency": "파주시청소년재단",
-      "title": "2026년 지역사회와 함께하는 청소년을 위한 성인동아리 \"Bloo…",
-      "date": "2026-12-09",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5162",
-      "firstSeen": "2026-12-09"
+      "title": "2027년 청소년프로젝트기획단 'Hi-5' 신입회원 모집",
+      "date": "2026-12-23",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5175",
+      "firstSeen": "2026-12-24"
     },
     {
-      "id": "paju-city-20261207111709611",
+      "id": "paju-agri-20261222181635476",
+      "source": "paju-agri",
+      "agency": "파주시 농업기술센터",
+      "title": "2027년 새해농업인실용교육 안내",
+      "date": "2026-12-22",
+      "url": "https://agri.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261222181635476",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "libnotice-84740",
+      "source": "library",
+      "agency": "파주시도서관",
+      "title": "파주시도서관 시요일 서비스 종료 안내",
+      "date": "2026-12-22",
+      "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=84740",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "paju-city-20261222162831288",
       "source": "paju-city",
       "agency": "파주시청",
-      "title": "2026 법원읍 눈내리는 초리골 눈썰매장 행사 개최",
-      "date": "2026-12-07",
-      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261207111709611",
-      "firstSeen": "2026-12-09"
+      "title": "12. 23.(수) 한국대학총학생공동포럼 집회에 따른 교통 통제 안내",
+      "date": "2026-12-22",
+      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261222162831288",
+      "firstSeen": "2026-12-24"
     },
     {
-      "id": "pcy-5157",
+      "id": "libnotice-84620",
+      "source": "library",
+      "agency": "파주시도서관",
+      "title": "2027년 1~2월 광탄도서관 창작한데이 휴강 공지",
+      "date": "2026-12-19",
+      "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=84620",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "abductions625-20261218163551964",
+      "source": "abductions625",
+      "agency": "국립6.25전쟁납북자기념관",
+      "title": "통일부 국립6.25전쟁납북자기념관 2026년 성범죄 경력자 취업 점검·확인 결과 공개",
+      "date": "2026-12-18",
+      "url": "https://www.abductions625.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1002&q_clCode=1&q_bbscttSn=20261218163551964",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pajutour-news-20261218134627244",
+      "source": "pajutour-news",
+      "agency": "파주시 문화관광포털",
+      "title": "2026년 파주시 자동차 무상점검 행사",
+      "date": "2026-12-18",
+      "url": "https://tour.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261218134627244",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "libnotice-84601",
+      "source": "library",
+      "agency": "파주시도서관",
+      "title": "야당역/문산역 부엉이책장 이용 일시 중단 안내 (12. 22 ~ 12. 24)",
+      "date": "2026-12-18",
+      "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=84601",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pcy-5174",
       "source": "pcy",
       "agency": "파주시청소년재단",
-      "title": "교하청소년문화의집 주차장 이용 제한 안내",
-      "date": "2026-12-04",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5157",
-      "firstSeen": "2026-12-09"
+      "title": "2027년 1월 운정청소년센터 휴관 및 알찬마루(체육관) 시간표 …",
+      "date": "2026-12-17",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5174",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pcy-5173",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "2027년 청소년댄스동아리 'CROW(크로우)' 신입회원 모집",
+      "date": "2026-12-17",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5173",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pcy-5172",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "2027년 청소년댄스동아리 'BEOM(범)' 신입회원 모집",
+      "date": "2026-12-17",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5172",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pcy-5171",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "2027년 청년서포터즈 '무한청춘' 신입회원 모집",
+      "date": "2026-12-17",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5171",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pcy-5170",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "2027년 청소년미술동아리 '무지개팔레트' 신입회원 모집",
+      "date": "2026-12-17",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5170",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pcy-5169",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "2027년 역사바로알리기동아리 '역지간g' 신입회원 모집",
+      "date": "2026-12-17",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5169",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "parking-721",
+      "source": "parking",
+      "agency": "파주파킹",
+      "title": "환승요금 할인 적용 방법",
+      "date": "2026-12-17",
+      "url": "https://parking.paju.go.kr/noticelist",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "nfm-paju-14527",
+      "source": "nfm-paju",
+      "agency": "국립민속박물관 파주",
+      "title": "2026년 세계민속 세시행사 <크리스마스 팥티> 안내 [12. 22.(화) ~ 12. 24.(목)]",
+      "date": "2026-12-16",
+      "url": "https://www.nfm.go.kr/paju/news/new/14527",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pcy-5168",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "2027 파주시청소년재단 청소년운영위원회 신규 위원 통합모집",
+      "date": "2026-12-16",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5168",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "heyri-177048783",
+      "source": "heyri",
+      "agency": "헤이리예술마을",
+      "title": "헤이리예술마을 동계 대비 및 제설 협조 안내",
+      "date": "2026-12-16",
+      "url": "https://www.heyri.net/news/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177048783&t=board",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pajusports-589fbe6d-2c09-4492",
+      "source": "pajusports",
+      "agency": "파주시체육회",
+      "title": "『제73회 경기도체육대회 대비 우수선수 지원 실시 안내 』",
+      "date": "2026-12-15",
+      "url": "https://pajusports.co.kr/notice/notice/589fbe6d-2c09-4492",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "paju-lll-20261214103011841",
+      "source": "paju-lll",
+      "agency": "파주시 평생학습관",
+      "title": "2027년 제1기 파주시 평생학습관 수강생 모집",
+      "date": "2026-12-14",
+      "url": "https://lll.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261214103011841",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pajusports-af84ae7c-5997-4528",
+      "source": "pajusports",
+      "agency": "파주시체육회",
+      "title": "2027 생활체육지도자 순회지도 알림 선정학교 결과",
+      "date": "2026-12-14",
+      "url": "https://pajusports.co.kr/notice/notice/af84ae7c-5997-4528",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pcy-5166",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "겨울방학 수영특강 모집 안내",
+      "date": "2026-12-11",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5166",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "parking-701",
+      "source": "parking",
+      "agency": "파주파킹",
+      "title": "GTX 운정중앙역 환승 주차장 진출·입구 안내",
+      "date": "2026-12-11",
+      "url": "https://parking.paju.go.kr/noticelist",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pajuscc-506",
+      "source": "pajuscc",
+      "agency": "파주시 육아종합지원센터",
+      "title": "2026년 영유아 성 행동 이해 및 성 행동 문제에 대한 대처 온라인 교육 신청 안내",
+      "date": "2026-12-10",
+      "url": "https://www.pajuscc.or.kr/s4_1/506",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "heyri-176945026",
+      "source": "heyri",
+      "agency": "헤이리예술마을",
+      "title": "'걸어본다' 展",
+      "by": "갤러리 아트리에 헤이리",
+      "date": "2026-12-10",
+      "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176945026&t=board",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "libnotice-84280",
+      "source": "library",
+      "agency": "중앙도서관",
+      "title": "2027년 시설물 대관 신청 관련 변동사항 안내",
+      "date": "2026-12-09",
+      "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=84280",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pajutour-news-20261207111709611",
+      "source": "pajutour-news",
+      "agency": "파주시 문화관광포털",
+      "title": "2026 법원읍 눈내리는 초리골 눈썰매장 행사 개최",
+      "date": "2026-12-07",
+      "url": "https://tour.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261207111709611",
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "heyri-176786981",
@@ -98,24 +315,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "pcy-5156",
-      "source": "pcy",
-      "agency": "파주시청소년재단",
-      "title": "「탄소중립 10대 약속지기(파주시 탄소중립 시민 실천단 2기)」 …",
-      "date": "2026-12-03",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5156",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pcy-5154",
-      "source": "pcy",
-      "agency": "파주시청소년재단",
-      "title": "12월 상시이용시설 이벤트 '다 같이 플레이타임!' 사전 참가자 …",
-      "date": "2026-12-03",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5154",
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "heyri-176699305",
       "source": "heyri",
       "agency": "헤이리예술마을",
@@ -144,24 +343,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "libnotice-84021",
-      "source": "library",
-      "agency": "파주시도서관",
-      "title": "2026년 12월 신간도서 입수안내",
-      "date": "2026-12-01",
-      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=84021",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pcy-5153",
-      "source": "pcy",
-      "agency": "파주시청소년재단",
-      "title": "2층, 4층 화장실 이용제한 안내",
-      "date": "2026-12-01",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5153",
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "pajucc-15",
       "source": "pajucc",
       "agency": "파주문화원",
@@ -171,19 +352,10 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "pcy-5152",
-      "source": "pcy",
-      "agency": "파주시청소년재단",
-      "title": "문산청소년센터 청소년 전용 체육관 26년 12월 이용 공지",
-      "date": "2026-11-30",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5152",
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "dmz-tour-520",
       "source": "dmz-tour",
       "agency": "파주 DMZ 평화관광",
-      "title": "▶ DMZ 평화관광 예약 일시 중단 안내 ◀",
+      "title": "▶ DMZ 평화관광 예약 일시 중단 안내 (정상운영·현장매표만 가능) ◀",
       "date": "2026-11-27",
       "url": "https://dmz.paju.go.kr:8443/Home/H30000/H30100/boardView?board_key=520",
       "firstSeen": "2026-12-09"
@@ -259,15 +431,6 @@
       "title": "2027년 장애인스포츠강좌이용권 전국동시신청 안내",
       "date": "2026-11-06",
       "url": "https://tour.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261106154043397",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pajutour-news-20261106152544175",
-      "source": "pajutour-news",
-      "agency": "파주시 문화관광포털",
-      "title": "2027년 스포츠강좌이용권 전국동시신청 안내",
-      "date": "2026-11-06",
-      "url": "https://tour.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261106152544175",
       "firstSeen": "2026-12-09"
     },
     {
@@ -355,15 +518,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "pajutour-news-20261102111852718",
-      "source": "pajutour-news",
-      "agency": "파주시 문화관광포털",
-      "title": "2026 모두랑파주 「모두가 함께하는 여행」 개최 안내",
-      "date": "2026-11-02",
-      "url": "https://tour.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261102111852718",
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "paju-lll-20261102170025361",
       "source": "paju-lll",
       "agency": "파주시 평생학습관",
@@ -400,154 +554,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "paju-lll-20261027102819463",
-      "source": "paju-lll",
-      "agency": "파주시 평생학습관",
-      "title": "2026년 금촌도시재생대학(특별과정_역량강화) 5기 수강생 모집",
-      "date": "2026-10-27",
-      "url": "https://lll.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261027102819463",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "heyri-175222844",
-      "source": "heyri",
-      "agency": "헤이리예술마을",
-      "title": "10월 무료 관람 안내",
-      "by": "한향림도자미술관",
-      "date": "2026-10-22",
-      "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175222844&t=board",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "abductions625-20261021170813414",
-      "source": "abductions625",
-      "agency": "국립6.25전쟁납북자기념관",
-      "title": "2026 특별전시실 전시 개편 공사에 따른 관람 제한 안내 (10.27 ~ 11.25)",
-      "date": "2026-10-21",
-      "url": "https://www.abductions625.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1002&q_clCode=1&q_bbscttSn=20261021170813414",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "libnotice-82780",
-      "source": "library",
-      "agency": "파주시도서관",
-      "title": "11월 동화랑 놀자! 가상체험동화 신청 안내(10/27~)",
-      "date": "2026-10-21",
-      "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=82780",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "libnotice-82740",
-      "source": "library",
-      "agency": "파평도서관",
-      "title": "2026년 파평도서관 희망도서 신청 서비스 종료 안내",
-      "date": "2026-10-20",
-      "url": "https://lib.paju.go.kr/pplib/menu/12104/bbs/20001/bbsPostDetail.do?postIdx=82740",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "heyri-175189145",
-      "source": "heyri",
-      "agency": "헤이리예술마을",
-      "title": "4.16 문화제 일상에서 기억하다. [폴폴 Pol Pol, 오늘도 사월]",
-      "by": "헤이리예술마을",
-      "date": "2026-10-20",
-      "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175189145&t=board",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "heyri-175188680",
-      "source": "heyri",
-      "agency": "헤이리예술마을",
-      "title": "함께 읽고 걸어보는 ‘장준하의 항일 대장정’ 첫 번째 이야기 ― 탈출편 『돌베개』 낭독회",
-      "by": "헤이리예술마을",
-      "date": "2026-10-20",
-      "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175188680&t=board",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pajusports-b419e609-339f-411f",
-      "source": "pajusports",
-      "agency": "파주시체육회",
-      "title": "파주시민 온가족 걷기대회",
-      "date": "2026-10-15",
-      "url": "https://pajusports.co.kr/notice/notice/b419e609-339f-411f",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pajusports-06e3d27d-8034-4e28",
-      "source": "pajusports",
-      "agency": "파주시체육회",
-      "title": "2026 파주시민화합체육대회 개최 안내",
-      "date": "2026-10-15",
-      "url": "https://pajusports.co.kr/notice/notice/06e3d27d-8034-4e28",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "gg-dmz-112909",
-      "source": "gg-dmz",
-      "agency": "경기도 DMZ 포털",
-      "title": "2026 DMZ OPEN ECO PEACE FORUM(2026. 10. 28)",
-      "date": "2026-10-14",
-      "url": "https://dmz.gg.go.kr/dmz/bbs/boardView.do?bsIdx=1&bIdx=112909&menuId=53",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pajuscc-500",
-      "source": "pajuscc",
-      "agency": "파주시 육아종합지원센터",
-      "title": "'마음은 읽어주고 행동은 가르치는 현실육아' 교육 안내",
-      "date": "2026-10-14",
-      "url": "https://www.pajuscc.or.kr/s4_1/500",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pajusports-86c12df3-6681-43da",
-      "source": "pajusports",
-      "agency": "파주시체육회",
-      "title": "체육회 임·직원의 지위를 이용한 선거운동 금지 등 안내",
-      "date": "2026-10-14",
-      "url": "https://pajusports.co.kr/notice/notice/86c12df3-6681-43da",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "bookcity-687",
-      "source": "bookcity",
-      "agency": "출판도시문화재단 · 지혜의숲",
-      "title": "지혜의숲 이용 제한 안내(10/13 ~ 10/15)",
-      "date": "2026-10-13",
-      "url": "https://www.forestofwisdom.or.kr/notice/view/687",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pajuscc-498",
-      "source": "pajuscc",
-      "agency": "파주시 육아종합지원센터",
-      "title": "2027 어린이집 원아모집 안내",
-      "date": "2026-10-13",
-      "url": "https://www.pajuscc.or.kr/s4_1/498",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "gg-dmz-112907",
-      "source": "gg-dmz",
-      "agency": "경기도 DMZ 포털",
-      "title": "2026 DMZ OPEN 페스티벌(2026. 10. 12. ~ 2026. 11. 29.)",
-      "date": "2026-10-12",
-      "url": "https://dmz.gg.go.kr/dmz/bbs/boardView.do?bsIdx=1&bIdx=112907&menuId=53",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "heyri-175034423",
-      "source": "heyri",
-      "agency": "헤이리예술마을",
-      "title": "쇼앤피, 쇼나조각과 김민·허진호·우승연 초대전",
-      "by": "쇼앤피",
-      "date": "2026-10-10",
-      "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175034423&t=board",
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "gondola-253",
       "source": "gondola",
       "agency": "임진각 평화곤돌라",
@@ -578,22 +584,22 @@
       "baseline": true
     },
     {
-      "id": "pajumaru-216",
-      "source": "pajumaru",
-      "agency": "장단콩웰빙마루",
-      "title": "2026 장독분양 된장 간장 가져가기 행사! 2026.12.11(금)~13(일) 3일간",
-      "date": null,
-      "url": "https://pajumaru.com/html/notice_view.asp?idx=216&page=1",
-      "firstSeen": "2026-12-09",
-      "baseline": true
-    },
-    {
       "id": "pajumaru-214",
       "source": "pajumaru",
       "agency": "장단콩웰빙마루",
       "title": "파주장단콩웰빙마루가 개장 5주년을 맞이했습니다.",
       "date": null,
       "url": "https://pajumaru.com/html/notice_view.asp?idx=214&page=1",
+      "firstSeen": "2026-12-09",
+      "baseline": true
+    },
+    {
+      "id": "pajumaru-216",
+      "source": "pajumaru",
+      "agency": "장단콩웰빙마루",
+      "title": "2026 장독분양 된장 간장 가져가기 행사! 2026.12.11(금)~13(일) 3일간",
+      "date": null,
+      "url": "https://pajumaru.com/html/notice_view.asp?idx=216&page=1",
       "firstSeen": "2026-12-09",
       "baseline": true
     },
@@ -624,16 +630,6 @@
       "title": "(주)파주장단콩웰빙마루 파주로컬푸드직매장 즉석반찬코너 입점 업체 모집 공고",
       "date": null,
       "url": "https://pajumaru.com/html/notice_view.asp?idx=210&page=1",
-      "firstSeen": "2026-12-09",
-      "baseline": true
-    },
-    {
-      "id": "pajumaru-208",
-      "source": "pajumaru",
-      "agency": "장단콩웰빙마루",
-      "title": "제21회 파주개성 인삼축제 부스 참가합니다!",
-      "date": null,
-      "url": "https://pajumaru.com/html/notice_view.asp?idx=208&page=1",
       "firstSeen": "2026-12-09",
       "baseline": true
     },
