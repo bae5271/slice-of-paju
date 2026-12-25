@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sources": {
-    "paju-city": "2건",
+    "paju-city": "3건",
     "pajutour-news": "8건",
     "paju-agri": "1건",
     "paju-lll": "8건",
@@ -31,6 +31,15 @@
       "date": "2026-12-24",
       "url": "https://www.dmzgondola.com/customer_center/notice-view.html?search_kind=&search_text=&board_name=notice&gotopage=1&no=255",
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "paju-city-20261224172333050",
+      "source": "paju-city",
+      "agency": "파주시청",
+      "title": "12. 26.(토) 자유고교연합, 대한자유호국단 집회에 따른 교통 통제 안내",
+      "date": "2026-12-24",
+      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261224172333050",
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "pcy-5176",
@@ -108,7 +117,7 @@
       "id": "libnotice-84601",
       "source": "library",
       "agency": "파주시도서관",
-      "title": "야당역/문산역 부엉이책장 이용 일시 중단 안내 (12. 22 ~ 12. 24)",
+      "title": "<야당만 이용가능> 문산역 부엉이책장 이용 일시 중단 안내 (12. 22 ~ 12. 26)",
       "date": "2026-12-18",
       "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=84601",
       "firstSeen": "2026-12-24"
