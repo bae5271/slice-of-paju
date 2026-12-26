@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sources": {
     "pajucf": "실패(fetch failed) → 이전 4건 유지",
     "pajutour": "100건",
-    "library": "243건",
+    "library": "229건",
     "bookcity": "16건",
     "ggtour": "2건",
     "nfmpaju": "2건",
@@ -281,7 +281,7 @@
       "place": "광탄도서관",
       "host": "광탄도서관",
       "target": "전체",
-      "status": "대기자접수",
+      "status": "접수마감",
       "url": "https://lib.paju.go.kr/gtlib/menu/13207/program/30015/lectureDetail.do?lectureIdx=58368",
       "firstSeen": "2026-12-24"
     },
@@ -434,7 +434,7 @@
       "place": "중앙도서관",
       "host": "중앙도서관",
       "target": "어린이",
-      "status": "대기자접수",
+      "status": "접수마감",
       "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58728",
       "firstSeen": "2026-12-24"
     },
@@ -570,6 +570,21 @@
       "host": "대관 공연",
       "url": "https://www.pajucf.or.kr/business/02_1_view.php?no=568",
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "library-58846",
+      "source": "library",
+      "sourceName": "파주시도서관",
+      "title": "두근두근 새 학기, 나도 어린이 아나운서!",
+      "kind": "교육·체험",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "place": "파주시도서관",
+      "host": "중앙도서관",
+      "target": "어린이",
+      "status": "접수예정",
+      "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58846",
+      "firstSeen": "2026-12-26"
     },
     {
       "id": "library-58806",
