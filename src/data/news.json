@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sources": {
     "paju-city": "3건",
     "pajutour-news": "8건",
@@ -20,7 +20,7 @@
     "pcy": "12건",
     "pajuscc": "15건",
     "pajusports": "15건",
-    "library": "22건"
+    "library": "25건"
   },
   "items": [
     {
@@ -119,7 +119,7 @@
       "agency": "파주시도서관",
       "title": "야당역/문산역 부엉이책장 이용 일시 중단 안내 (12. 22 ~ 12. 24)",
       "date": "2026-12-18",
-      "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=84601",
+      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=84601",
       "firstSeen": "2026-12-24"
     },
     {
@@ -193,6 +193,15 @@
       "date": "2026-12-16",
       "url": "https://www.nfm.go.kr/paju/news/new/14527",
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "libnotice-84521",
+      "source": "library",
+      "agency": "파주시도서관",
+      "title": "[교하,한빛,해솔, 한울도서관] 2027년 시설물 대관 신청 시스템 변경 안내",
+      "date": "2026-12-16",
+      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=84521",
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "pcy-5168",
