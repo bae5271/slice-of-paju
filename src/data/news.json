@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "sources": {
     "paju-city": "3건",
     "pajutour-news": "8건",
@@ -23,6 +23,26 @@
     "library": "25건"
   },
   "items": [
+    {
+      "id": "heyri-177408926",
+      "source": "heyri",
+      "agency": "헤이리예술마을",
+      "title": "김예지 작가 초대전 《생명이 숨 쉬는 풍경》 WHERE LIFE BREATHES",
+      "by": "쇼앤피",
+      "date": null,
+      "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177408926&t=board",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "heyri-177408882",
+      "source": "heyri",
+      "agency": "헤이리예술마을",
+      "title": "이정은 작가 초대전 《하늘에 그리는 편지》 LOVE +1",
+      "by": "쇼앤피",
+      "date": null,
+      "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177408882&t=board",
+      "firstSeen": "2026-12-28"
+    },
     {
       "id": "gondola-255",
       "source": "gondola",

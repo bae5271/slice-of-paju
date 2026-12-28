@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "sources": {
     "pajucf": "10건",
     "pajutour": "100건",
@@ -168,21 +168,6 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "library-58586",
-      "source": "library",
-      "sourceName": "중앙도서관",
-      "title": "나나올리브에게 원화전 & 편지 쓰기",
-      "kind": "교육·체험",
-      "start": "2026-12-15",
-      "end": "2026-12-27",
-      "place": "중앙도서관",
-      "host": "중앙도서관",
-      "target": "어린이",
-      "status": "접수중",
-      "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58586",
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "library-58706",
       "source": "library",
       "sourceName": "한빛도서관",
@@ -238,7 +223,7 @@
       "place": "중앙도서관",
       "host": "중앙도서관",
       "target": "어린이",
-      "status": "접수중",
+      "status": "대기자접수",
       "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58726",
       "firstSeen": "2026-12-24"
     },
@@ -304,7 +289,7 @@
       "place": "중앙도서관",
       "host": "중앙도서관",
       "target": "어린이",
-      "status": "대기자접수",
+      "status": "접수마감",
       "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58728",
       "firstSeen": "2026-12-24"
     },
