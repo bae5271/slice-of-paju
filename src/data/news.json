@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "sources": {
-    "paju-city": "3건",
+    "paju-city": "2건",
     "pajutour-news": "8건",
-    "paju-agri": "1건",
+    "paju-agri": "2건",
     "paju-lll": "8건",
     "parking": "25건",
     "pajucc": "실패(파주문화원: 글을 하나도 못 읽음 (페이지 구조가 바뀌었을 수 있음)) → 이전 1건 유지",
@@ -23,6 +23,24 @@
     "library": "25건"
   },
   "items": [
+    {
+      "id": "paju-agri-20261228165438623",
+      "source": "paju-agri",
+      "agency": "파주시 농업기술센터",
+      "title": "2027년 공동영농 확산지원 사업 시행지침 및 사업자 모집 알림",
+      "date": "2026-12-28",
+      "url": "https://agri.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261228165438623",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "paju-city-20261228144228108",
+      "source": "paju-city",
+      "agency": "파주시청",
+      "title": "12. 31.(목) 2026년 제야의종 타종행사에 따른 교통 통제 안내",
+      "date": "2026-12-28",
+      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261228144228108",
+      "firstSeen": "2026-12-29"
+    },
     {
       "id": "heyri-177408926",
       "source": "heyri",
@@ -95,15 +113,6 @@
       "title": "파주시도서관 시요일 서비스 종료 안내",
       "date": "2026-12-22",
       "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=84740",
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "paju-city-20261222162831288",
-      "source": "paju-city",
-      "agency": "파주시청",
-      "title": "12. 23.(수) 한국대학총학생공동포럼 집회에 따른 교통 통제 안내",
-      "date": "2026-12-22",
-      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261222162831288",
       "firstSeen": "2026-12-24"
     },
     {
@@ -571,24 +580,6 @@
       "title": "내 손으로 만드는 통일공방(2026.11.~12.)",
       "date": "2026-10-30",
       "url": "https://dmz.gg.go.kr/dmz/bbs/boardView.do?bsIdx=1&bIdx=112916&menuId=53",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "paju-lll-20261029172119468",
-      "source": "paju-lll",
-      "agency": "파주시 평생학습관",
-      "title": "2027년 파주시 평생학습관 교육강사 모집 재공고",
-      "date": "2026-10-29",
-      "url": "https://lll.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261029172119468",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "pajusports-872fc796-b029-451d",
-      "source": "pajusports",
-      "agency": "파주시체육회",
-      "title": "2026 파주시민화합체육대회 및 온가족 걷기대회 주차 안내",
-      "date": "2026-10-29",
-      "url": "https://pajusports.co.kr/notice/notice/872fc796-b029-451d",
       "firstSeen": "2026-12-09"
     },
     {
