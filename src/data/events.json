@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sources": {
     "pajucf": "실패(fetch failed) → 이전 3건 유지",
     "pajutour": "100건",
@@ -193,7 +193,7 @@
       "place": "가람도서관",
       "host": "가람도서관",
       "target": "성인",
-      "status": "접수중",
+      "status": "접수마감",
       "url": "https://lib.paju.go.kr/grlib/menu/11211/program/30015/lectureDetail.do?lectureIdx=58547",
       "firstSeen": "2026-12-24"
     },
@@ -289,7 +289,7 @@
       "place": "중앙도서관",
       "host": "중앙도서관",
       "target": "어린이",
-      "status": "접수마감",
+      "status": "대기자접수",
       "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58728",
       "firstSeen": "2026-12-24"
     },
@@ -394,7 +394,7 @@
       "place": "중앙도서관",
       "host": "중앙도서관",
       "target": "청소년",
-      "status": "대기자접수",
+      "status": "접수중",
       "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58786",
       "firstSeen": "2026-12-24"
     },
@@ -437,7 +437,7 @@
       "place": "파주시도서관",
       "host": "중앙도서관",
       "target": "어린이",
-      "status": "접수예정",
+      "status": "접수마감",
       "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58846",
       "firstSeen": "2026-12-26"
     },

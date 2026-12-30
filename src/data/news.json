@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sources": {
-    "paju-city": "2건",
+    "paju-city": "1건",
     "pajutour-news": "8건",
-    "paju-agri": "2건",
+    "paju-agri": "3건",
     "paju-lll": "8건",
     "parking": "25건",
     "pajucc": "실패(파주문화원: 글을 하나도 못 읽음 (페이지 구조가 바뀌었을 수 있음)) → 이전 1건 유지",
@@ -20,9 +20,63 @@
     "pcy": "12건",
     "pajuscc": "15건",
     "pajusports": "15건",
-    "library": "25건"
+    "library": "23건"
   },
   "items": [
+    {
+      "id": "libnotice-85041",
+      "source": "library",
+      "agency": "파주시도서관",
+      "title": "2027년 파주시도서관 구독형 전자책 서비스 재개 안내",
+      "date": "2026-12-30",
+      "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=85041",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "pcy-5177",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "2027년 새해 복 많이 받으세요!",
+      "date": "2026-12-30",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5177",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "paju-agri-20261229160325186",
+      "source": "paju-agri",
+      "agency": "파주시 농업기술센터",
+      "title": "2027년 후계농업경영인(일반형, 청년창업형) 대상자 모집 안내",
+      "date": "2026-12-29",
+      "url": "https://agri.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261229160325186",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "paju-lll-20261229132627791",
+      "source": "paju-lll",
+      "agency": "파주시 평생학습관",
+      "title": "카카오톡 채널 개설 안내",
+      "date": "2026-12-29",
+      "url": "https://lll.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261229132627791",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "libnotice-85002",
+      "source": "library",
+      "agency": "파주시도서관",
+      "title": "경기도 도서택배서비스(내 생애 첫 도서관, 두루두루) 일시 중단 안내 (1/1~1/18)",
+      "date": "2026-12-29",
+      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=85002",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "paju-city-20261229210446671",
+      "source": "paju-city",
+      "agency": "파주시청",
+      "title": "비대면진료 제도 시행 초기 계도기간 운영 안내",
+      "date": "2026-12-29",
+      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261229210446671",
+      "firstSeen": "2026-12-30"
+    },
     {
       "id": "paju-agri-20261228165438623",
       "source": "paju-agri",
@@ -33,21 +87,12 @@
       "firstSeen": "2026-12-29"
     },
     {
-      "id": "paju-city-20261228144228108",
-      "source": "paju-city",
-      "agency": "파주시청",
-      "title": "12. 31.(목) 2026년 제야의종 타종행사에 따른 교통 통제 안내",
-      "date": "2026-12-28",
-      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261228144228108",
-      "firstSeen": "2026-12-29"
-    },
-    {
       "id": "heyri-177408926",
       "source": "heyri",
       "agency": "헤이리예술마을",
       "title": "김예지 작가 초대전 《생명이 숨 쉬는 풍경》 WHERE LIFE BREATHES",
       "by": "쇼앤피",
-      "date": null,
+      "date": "2026-12-27",
       "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177408926&t=board",
       "firstSeen": "2026-12-28"
     },
@@ -57,7 +102,7 @@
       "agency": "헤이리예술마을",
       "title": "이정은 작가 초대전 《하늘에 그리는 편지》 LOVE +1",
       "by": "쇼앤피",
-      "date": null,
+      "date": "2026-12-27",
       "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177408882&t=board",
       "firstSeen": "2026-12-28"
     },
@@ -69,15 +114,6 @@
       "date": "2026-12-24",
       "url": "https://www.dmzgondola.com/customer_center/notice-view.html?search_kind=&search_text=&board_name=notice&gotopage=1&no=255",
       "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "paju-city-20261224172333050",
-      "source": "paju-city",
-      "agency": "파주시청",
-      "title": "12. 26.(토) 자유고교연합, 대한자유호국단 집회에 따른 교통 통제 안내",
-      "date": "2026-12-24",
-      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261224172333050",
-      "firstSeen": "2026-12-25"
     },
     {
       "id": "pcy-5176",
@@ -105,6 +141,15 @@
       "date": "2026-12-22",
       "url": "https://agri.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261222181635476",
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pajuscc-507",
+      "source": "pajuscc",
+      "agency": "파주시 육아종합지원센터",
+      "title": "누리과정 포털 학부모 대상 공모전 및 상담 안내",
+      "date": "2026-12-22",
+      "url": "https://www.pajuscc.or.kr/s4_1/507",
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "libnotice-84740",
@@ -140,15 +185,6 @@
       "title": "2026년 파주시 자동차 무상점검 행사",
       "date": "2026-12-18",
       "url": "https://tour.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261218134627244",
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "libnotice-84601",
-      "source": "library",
-      "agency": "파주시도서관",
-      "title": "야당역/문산역 부엉이책장 이용 일시 중단 안내 (12. 22 ~ 12. 24)",
-      "date": "2026-12-18",
-      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=84601",
       "firstSeen": "2026-12-24"
     },
     {
@@ -224,15 +260,6 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "libnotice-84521",
-      "source": "library",
-      "agency": "파주시도서관",
-      "title": "[교하,한빛,해솔, 한울도서관] 2027년 시설물 대관 신청 시스템 변경 안내",
-      "date": "2026-12-16",
-      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=84521",
-      "firstSeen": "2026-12-27"
-    },
-    {
       "id": "pcy-5168",
       "source": "pcy",
       "agency": "파주시청소년재단",
@@ -275,15 +302,6 @@
       "title": "2027 생활체육지도자 순회지도 알림 선정학교 결과",
       "date": "2026-12-14",
       "url": "https://pajusports.co.kr/notice/notice/af84ae7c-5997-4528",
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "pcy-5166",
-      "source": "pcy",
-      "agency": "파주시청소년재단",
-      "title": "겨울방학 수영특강 모집 안내",
-      "date": "2026-12-11",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5166",
       "firstSeen": "2026-12-24"
     },
     {
@@ -435,6 +453,15 @@
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "pajuscc-505",
+      "source": "pajuscc",
+      "agency": "파주시 육아종합지원센터",
+      "title": "2026년도 유보교육정책사업 시범기관, 보호자(학부모) 대상 설문조사 안내",
+      "date": "2026-11-20",
+      "url": "https://www.pajuscc.or.kr/s4_1/505",
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "heyri-175722111",
       "source": "heyri",
       "agency": "헤이리예술마을",
@@ -488,6 +515,15 @@
       "date": "2026-11-05",
       "url": "https://www.dmzgondola.com/customer_center/notice-view.html?search_kind=&search_text=&board_name=notice&gotopage=1&no=248",
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "pajuscc-504",
+      "source": "pajuscc",
+      "agency": "파주시 육아종합지원센터",
+      "title": "2026 파주 아이랑 교육공동체 역량 강화 연수",
+      "date": "2026-11-05",
+      "url": "https://www.pajuscc.or.kr/s4_1/504",
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "paju-lll-20261105140043193",
@@ -571,15 +607,6 @@
       "title": "제2회 [찾아가는 파주+대학/ 정재승 KAIST 교수 초청] 개최 안내",
       "date": "2026-11-02",
       "url": "https://lll.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261102170025361",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "gg-dmz-112916",
-      "source": "gg-dmz",
-      "agency": "경기도 DMZ 포털",
-      "title": "내 손으로 만드는 통일공방(2026.11.~12.)",
-      "date": "2026-10-30",
-      "url": "https://dmz.gg.go.kr/dmz/bbs/boardView.do?bsIdx=1&bIdx=112916&menuId=53",
       "firstSeen": "2026-12-09"
     },
     {
