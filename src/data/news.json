@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "sources": {
     "paju-city": "1건",
     "pajutour-news": "8건",
@@ -24,6 +24,24 @@
   },
   "items": [
     {
+      "id": "bookcity-688",
+      "source": "bookcity",
+      "agency": "출판도시문화재단 · 지혜의숲",
+      "title": "아시아출판문화정보센터 신정 연휴 운영 안내",
+      "date": "2026-12-31",
+      "url": "https://www.forestofwisdom.or.kr/notice/view/688",
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "pajuscc-508",
+      "source": "pajuscc",
+      "agency": "파주시 육아종합지원센터",
+      "title": "운정다누림장애인복지관 '특수교육대상 초등학교 입학의 모든 것' 부모교육 안내",
+      "date": "2026-12-30",
+      "url": "https://www.pajuscc.or.kr/s4_1/508",
+      "firstSeen": "2026-12-31"
+    },
+    {
       "id": "libnotice-85041",
       "source": "library",
       "agency": "파주시도서관",
@@ -31,6 +49,15 @@
       "date": "2026-12-30",
       "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=85041",
       "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "libnotice-85060",
+      "source": "library",
+      "agency": "파주시도서관",
+      "title": "2027년 12월 신간도서 입수안내",
+      "date": "2026-12-30",
+      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=85060",
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "pcy-5177",
@@ -57,15 +84,6 @@
       "title": "카카오톡 채널 개설 안내",
       "date": "2026-12-29",
       "url": "https://lll.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261229132627791",
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "libnotice-85002",
-      "source": "library",
-      "agency": "파주시도서관",
-      "title": "경기도 도서택배서비스(내 생애 첫 도서관, 두루두루) 일시 중단 안내 (1/1~1/18)",
-      "date": "2026-12-29",
-      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=85002",
       "firstSeen": "2026-12-30"
     },
     {
@@ -517,15 +535,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "pajuscc-504",
-      "source": "pajuscc",
-      "agency": "파주시 육아종합지원센터",
-      "title": "2026 파주 아이랑 교육공동체 역량 강화 연수",
-      "date": "2026-11-05",
-      "url": "https://www.pajuscc.or.kr/s4_1/504",
-      "firstSeen": "2026-12-30"
-    },
-    {
       "id": "paju-lll-20261105140043193",
       "source": "paju-lll",
       "agency": "파주시 평생학습관",
@@ -640,16 +649,6 @@
       "baseline": true
     },
     {
-      "id": "pajumaru-214",
-      "source": "pajumaru",
-      "agency": "장단콩웰빙마루",
-      "title": "파주장단콩웰빙마루가 개장 5주년을 맞이했습니다.",
-      "date": null,
-      "url": "https://pajumaru.com/html/notice_view.asp?idx=214&page=1",
-      "firstSeen": "2026-12-09",
-      "baseline": true
-    },
-    {
       "id": "pajumaru-216",
       "source": "pajumaru",
       "agency": "장단콩웰빙마루",
@@ -670,22 +669,22 @@
       "baseline": true
     },
     {
+      "id": "pajumaru-214",
+      "source": "pajumaru",
+      "agency": "장단콩웰빙마루",
+      "title": "파주장단콩웰빙마루가 개장 5주년을 맞이했습니다.",
+      "date": null,
+      "url": "https://pajumaru.com/html/notice_view.asp?idx=214&page=1",
+      "firstSeen": "2026-12-09",
+      "baseline": true
+    },
+    {
       "id": "pajumaru-213",
       "source": "pajumaru",
       "agency": "장단콩웰빙마루",
       "title": "2026 파주페이페스타에 로컬푸드 출점하였습니다!",
       "date": null,
       "url": "https://pajumaru.com/html/notice_view.asp?idx=213&page=1",
-      "firstSeen": "2026-12-09",
-      "baseline": true
-    },
-    {
-      "id": "pajumaru-210",
-      "source": "pajumaru",
-      "agency": "장단콩웰빙마루",
-      "title": "(주)파주장단콩웰빙마루 파주로컬푸드직매장 즉석반찬코너 입점 업체 모집 공고",
-      "date": null,
-      "url": "https://pajumaru.com/html/notice_view.asp?idx=210&page=1",
       "firstSeen": "2026-12-09",
       "baseline": true
     },
