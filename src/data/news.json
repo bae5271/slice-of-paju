@@ -1,28 +1,46 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sources": {
-    "paju-city": "1건",
+    "paju-city": "0건",
     "pajutour-news": "8건",
-    "paju-agri": "3건",
+    "paju-agri": "2건",
     "paju-lll": "8건",
     "parking": "25건",
     "pajucc": "실패(파주문화원: 글을 하나도 못 읽음 (페이지 구조가 바뀌었을 수 있음)) → 이전 1건 유지",
     "heyri": "30건",
     "bookcity": "20건",
     "bookcity-tenants": "11건",
-    "dmz-tour": "20건",
-    "gondola": "11건",
-    "abductions625": "10건",
+    "dmz-tour": "실패(fetch failed) → 이전 2건 유지",
+    "gondola": "10건",
+    "abductions625": "실패(fetch failed) → 이전 1건 유지",
     "nfm-paju": "15건",
-    "gg-dmz": "4건",
+    "gg-dmz": "실패(fetch failed) → 이전 0건 유지",
     "pajumaru": "10건",
-    "pjcitytour": "실패(HTTP 403 https://www.pjcitytour.kr/support/notice) → 이전 1건 유지",
+    "pjcitytour": "10건",
     "pcy": "12건",
     "pajuscc": "15건",
     "pajusports": "15건",
     "library": "23건"
   },
   "items": [
+    {
+      "id": "gondola-256",
+      "source": "gondola",
+      "agency": "임진각 평화곤돌라",
+      "title": "300만 방문 기념 3·3·3 프로모션 안내 (1/1~1/31)",
+      "date": null,
+      "url": "https://www.dmzgondola.com/event/event-view.html?search_kind=&search_text=&board_name=event&s_list_kind=&gotopage=1&no=256",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "heyri-177507233",
+      "source": "heyri",
+      "agency": "헤이리예술마을",
+      "title": "사단법인 헤이리 공익법인 지정 안내",
+      "date": null,
+      "url": "https://www.heyri.net/news/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177507233&t=board",
+      "firstSeen": "2027-01-01"
+    },
     {
       "id": "bookcity-688",
       "source": "bookcity",
@@ -31,6 +49,15 @@
       "date": "2026-12-31",
       "url": "https://www.forestofwisdom.or.kr/notice/view/688",
       "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "pcy-5178",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "문산청소년센터 청소년 전용 체육관 27년 1월 이용 공지",
+      "date": "2026-12-31",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5178",
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "pajuscc-508",
@@ -87,13 +114,13 @@
       "firstSeen": "2026-12-30"
     },
     {
-      "id": "paju-city-20261229210446671",
-      "source": "paju-city",
-      "agency": "파주시청",
-      "title": "비대면진료 제도 시행 초기 계도기간 운영 안내",
+      "id": "libnotice-85002",
+      "source": "library",
+      "agency": "파주시도서관",
+      "title": "경기도 도서택배서비스(내 생애 첫 도서관, 두루두루) 일시 중단 안내 (1/1~1/18)",
       "date": "2026-12-29",
-      "url": "https://www.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261229210446671",
-      "firstSeen": "2026-12-30"
+      "url": "https://lib.paju.go.kr/grlib/menu/11217/bbs/20001/bbsPostDetail.do?postIdx=85002",
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "paju-agri-20261228165438623",
@@ -149,15 +176,6 @@
       "title": "2027년 청소년프로젝트기획단 'Hi-5' 신입회원 모집",
       "date": "2026-12-23",
       "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5175",
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "paju-agri-20261222181635476",
-      "source": "paju-agri",
-      "agency": "파주시 농업기술센터",
-      "title": "2027년 새해농업인실용교육 안내",
-      "date": "2026-12-22",
-      "url": "https://agri.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261222181635476",
       "firstSeen": "2026-12-24"
     },
     {
@@ -275,15 +293,6 @@
       "title": "2026년 세계민속 세시행사 <크리스마스 팥티> 안내 [12. 22.(화) ~ 12. 24.(목)]",
       "date": "2026-12-16",
       "url": "https://www.nfm.go.kr/paju/news/new/14527",
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "pcy-5168",
-      "source": "pcy",
-      "agency": "파주시청소년재단",
-      "title": "2027 파주시청소년재단 청소년운영위원회 신규 위원 통합모집",
-      "date": "2026-12-16",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5168",
       "firstSeen": "2026-12-24"
     },
     {
@@ -592,15 +601,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "libnotice-83200",
-      "source": "library",
-      "agency": "파주시도서관",
-      "title": "2026년 파주시도서관 구독형 전자책 서비스 마감 안내(11/28 종료)",
-      "date": "2026-11-03",
-      "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=83200",
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "libnotice-83161",
       "source": "library",
       "agency": "문산도서관",
@@ -625,26 +625,6 @@
       "title": "2027년 1월 1일 해돋이 축제",
       "date": null,
       "url": "https://www.dmzgondola.com/event/event-view.html?search_kind=&search_text=&board_name=event&s_list_kind=&gotopage=1&no=253",
-      "firstSeen": "2026-12-09",
-      "baseline": true
-    },
-    {
-      "id": "gondola-251",
-      "source": "gondola",
-      "agency": "임진각 평화곤돌라",
-      "title": "2027 수능 수험생 무료탑승 이벤트!",
-      "date": null,
-      "url": "https://www.dmzgondola.com/event/event-view.html?search_kind=&search_text=&board_name=event&s_list_kind=&gotopage=1&no=251",
-      "firstSeen": "2026-12-09",
-      "baseline": true
-    },
-    {
-      "id": "gondola-218",
-      "source": "gondola",
-      "agency": "임진각 평화곤돌라",
-      "title": "곤돌라 타고 캠프그리브스까지 자유롭게 관람",
-      "date": null,
-      "url": "https://www.dmzgondola.com/event/event-view.html?search_kind=&search_text=&board_name=event&s_list_kind=&gotopage=1&no=218",
       "firstSeen": "2026-12-09",
       "baseline": true
     },
