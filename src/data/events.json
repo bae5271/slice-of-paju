@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "sources": {
-    "pajucf": "10건",
+    "pajucf": "실패(fetch failed) → 이전 1건 유지",
     "pajutour": "100건",
-    "library": "229건",
+    "library": "215건",
     "bookcity": "0건",
     "ggtour": "0건",
     "nfmpaju": "1건",
@@ -50,7 +50,7 @@
       "place": "중앙도서관",
       "host": "중앙도서관",
       "target": "전체",
-      "status": "접수예정",
+      "status": "접수중",
       "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58787",
       "firstSeen": "2026-12-24"
     },
@@ -65,7 +65,7 @@
       "place": "문산도서관",
       "host": "문산도서관",
       "target": "전체",
-      "status": "접수예정",
+      "status": "접수중",
       "url": "https://lib.paju.go.kr/mslib/menu/10296/program/30015/lectureDetail.do?lectureIdx=58866",
       "firstSeen": "2026-12-31"
     },
@@ -181,6 +181,21 @@
       "firstSeen": "2026-12-31"
     },
     {
+      "id": "library-58946",
+      "source": "library",
+      "sourceName": "파주시도서관",
+      "title": "솔빛×정목중<정(正)다운 목(睦)소리로 함께하는 어린이 책놀이>",
+      "kind": "교육·체험",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "place": "파주시도서관",
+      "host": "중앙도서관",
+      "target": "어린이",
+      "status": "접수중",
+      "url": "https://lib.paju.go.kr/jalib/menu/10071/program/30015/lectureDetail.do?lectureIdx=58946",
+      "firstSeen": "2027-01-02"
+    },
+    {
       "id": "library-58807",
       "source": "library",
       "sourceName": "한빛도서관",
@@ -251,7 +266,7 @@
       "place": "문산도서관",
       "host": "문산도서관",
       "target": "어린이",
-      "status": "대기자접수",
+      "status": "접수마감",
       "url": "https://lib.paju.go.kr/mslib/menu/10296/program/30015/lectureDetail.do?lectureIdx=58766",
       "firstSeen": "2026-12-24"
     },

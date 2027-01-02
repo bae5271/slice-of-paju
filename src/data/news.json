@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "sources": {
     "paju-city": "0건",
     "pajutour-news": "8건",
@@ -10,19 +10,38 @@
     "heyri": "30건",
     "bookcity": "20건",
     "bookcity-tenants": "11건",
-    "dmz-tour": "실패(fetch failed) → 이전 2건 유지",
-    "gondola": "10건",
-    "abductions625": "실패(fetch failed) → 이전 1건 유지",
+    "dmz-tour": "20건",
+    "gondola": "9건",
+    "abductions625": "10건",
     "nfm-paju": "15건",
-    "gg-dmz": "실패(fetch failed) → 이전 0건 유지",
+    "gg-dmz": "4건",
     "pajumaru": "10건",
-    "pjcitytour": "10건",
+    "pjcitytour": "실패(HTTP 403 https://www.pjcitytour.kr/support/notice) → 이전 1건 유지",
     "pcy": "12건",
     "pajuscc": "15건",
     "pajusports": "15건",
     "library": "23건"
   },
   "items": [
+    {
+      "id": "pcy-5179",
+      "source": "pcy",
+      "agency": "파주시청소년재단",
+      "title": "2027년 파주시청소년예술제 운영 안내",
+      "date": "2027-01-02",
+      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5179",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "heyri-177548559",
+      "source": "heyri",
+      "agency": "헤이리예술마을",
+      "title": "갤러리 아트리에 헤이리 '걸어본다' 展",
+      "by": "갤러리 아트리에 헤이리",
+      "date": null,
+      "url": "https://www.heyri.net/mynews/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177548559&t=board",
+      "firstSeen": "2027-01-02"
+    },
     {
       "id": "gondola-256",
       "source": "gondola",
@@ -266,15 +285,6 @@
       "title": "2027년 청소년미술동아리 '무지개팔레트' 신입회원 모집",
       "date": "2026-12-17",
       "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5170",
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "pcy-5169",
-      "source": "pcy",
-      "agency": "파주시청소년재단",
-      "title": "2027년 역사바로알리기동아리 '역지간g' 신입회원 모집",
-      "date": "2026-12-17",
-      "url": "https://www.pcy.or.kr/bbs/board.php?bo_table=notice&wr_id=5169",
       "firstSeen": "2026-12-24"
     },
     {
@@ -599,34 +609,6 @@
       "date": "2026-11-03",
       "url": "https://lib.paju.go.kr/jalib/menu/10079/bbs/20001/bbsPostDetail.do?postIdx=83201",
       "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "libnotice-83161",
-      "source": "library",
-      "agency": "문산도서관",
-      "title": "2026년 문산도서관 희망도서 서비스 종료 안내 (11/22 신청마감)",
-      "date": "2026-11-02",
-      "url": "https://lib.paju.go.kr/mslib/menu/10304/bbs/20001/bbsPostDetail.do?postIdx=83161",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "paju-lll-20261102170025361",
-      "source": "paju-lll",
-      "agency": "파주시 평생학습관",
-      "title": "제2회 [찾아가는 파주+대학/ 정재승 KAIST 교수 초청] 개최 안내",
-      "date": "2026-11-02",
-      "url": "https://lll.paju.go.kr/user/board/BD_board.view.do?bbsCd=2001&seq=20261102170025361",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "gondola-253",
-      "source": "gondola",
-      "agency": "임진각 평화곤돌라",
-      "title": "2027년 1월 1일 해돋이 축제",
-      "date": null,
-      "url": "https://www.dmzgondola.com/event/event-view.html?search_kind=&search_text=&board_name=event&s_list_kind=&gotopage=1&no=253",
-      "firstSeen": "2026-12-09",
-      "baseline": true
     },
     {
       "id": "pajumaru-216",
